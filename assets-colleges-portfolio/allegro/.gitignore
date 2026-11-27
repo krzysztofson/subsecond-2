@@ -1,0 +1,9 @@
+.env
+.secrets/
+state/
+build/
+.bin/
+grafiki/work/
+grafiki/review/
+node_modules/
+grafiki/render/

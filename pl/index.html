@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>subsecond — strona i social media, które przyprowadzają klientów</title>
+    <meta
+      name="description"
+      content="Strona premium, treści w stylu Twojej marki i więcej klientów z ruchu, który już masz. Wszystko w rękach jednej osoby. Umów bezpłatny, 20-minutowy przegląd strony."
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="https://subsecond.app/pl/" />
+    <link rel="alternate" hreflang="en" href="https://subsecond.app/" />
+    <link rel="alternate" hreflang="pl" href="https://subsecond.app/pl/" />
+    <link rel="alternate" hreflang="x-default" href="https://subsecond.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://subsecond.app/pl/" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:title" content="Strona i social media powinny przyprowadzać klientów. Dbam o to, żeby tak było." />
+    <meta
+      property="og:description"
+      content="Strona premium, treści w stylu Twojej marki i więcej klientów z ruchu, który już masz. Wszystko w rękach jednej osoby."
+    />
+    <meta property="og:image" content="https://subsecond.app/og-image.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Strona i social media powinny przyprowadzać klientów. Dbam o to, żeby tak było." />
+    <meta
+      name="twitter:description"
+      content="Strona premium, treści w stylu Twojej marki i więcej klientów z ruchu, który już masz. Wszystko w rękach jednej osoby."
+    />
+    <meta name="twitter:image" content="https://subsecond.app/og-image.svg" />
+    <link rel="preconnect" href="https://assets.calendly.com" />
+    <link rel="preconnect" href="https://calendly.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Unbounded:wght@300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/widgets.css" />
+    <link rel="stylesheet" href="/src/styles/b.css" />
+  </head>
+  <body class="pr" data-page="home-pl" data-page-name="Homepage PL">
+    <script>
+      // Pick Pearl (light) or Onyx (dark) before first paint; src/theme.ts takes over after load.
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem('subsecond-b-theme'); } catch (e) {}
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        if (t === 'dark') document.body.classList.add('t-onyx');
+        document.documentElement.style.colorScheme = t;
+      })();
+    </script>
+    <header id="top" class="pr-hero">
+      <div class="pr-light" aria-hidden="true"></div>
+      <nav class="glass pr-nav" aria-label="Główna">
+        <a href="#top" class="pr-logo">subsecond</a>
+        <div class="pr-links">
+          <a href="#offers">Usługi</a>
+          <a href="/pl/social-media/">Social media</a>
+          <a href="/pl/strony-dla-klinik/">Strony dla klinik</a>
+          <a href="#results">Efekty</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="pr-lang" role="group" aria-label="Język">
+          <a href="/" hreflang="en" lang="en" data-lang-switch="en">EN</a><a href="/pl/" hreflang="pl" aria-current="page">PL</a>
+        </div>
+        <button type="button" class="pr-theme" data-theme-toggle aria-label="Włącz tryb ciemny">
+          <svg class="ic i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg
+          ><svg class="ic i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"></path></svg>
+        </button>
+        <a href="#book" class="btn btn-ink" style="min-height: 44px; padding: 0 18px; font-size: 14px" data-booking-cta="nav"
+          >Umów przegląd</a
+        >
+      </nav>
+      <div class="wrap pr-grid">
+        <h1 class="disp pr-h1" style="font-size: clamp(32px, 3.9vw, 56px)">
+          <span style="display: block">Strona i social media powinny przyprowadzać klientów.</span
+          ><span class="pr-h1-acc" style="display: block">Dbam o to, żeby tak było.</span>
+        </h1>
+        <div class="pr-stage">
+          <span class="pr-caustic" aria-hidden="true"></span>
+          <span class="pr-shadow" aria-hidden="true"></span>
+          <div class="pr-lens pr-ring">
+            <p class="pr-lens-k">Klienci widzą średnio</p>
+            <p class="disp pr-lens-n">25%</p>
+            <p class="pr-lens-k">więcej rezerwacji w 90 dni</p>
+          </div>
+        </div>
+        <div class="pr-foot">
+          <p class="pr-sub">
+            Pomagam firmom usługowym poprawić marketing, żeby zarabiały więcej. Strona premium, treści w stylu marki
+            i więcej klientów z ruchu, który już masz. Wszystkim zajmuje się jedna osoba. Wysyłasz maila, a sprawa
+            jest załatwiona.
+          </p>
+          <div class="pr-ctas">
+            <a href="#book" class="btn btn-ink" data-booking-cta="hero"
+              ><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg
+              >Umów bezpłatny, 20-minutowy przegląd strony</a
+            >
+            <a href="#review" class="btn btn-clear" data-review-cta="hero"
+              ><svg class="ic fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"></path></svg>Bezpłatna analiza wideo, bez rozmowy</a
+            >
+            <a href="#results" class="pr-link" style="align-self: flex-start">Zobacz efekty</a>
+            <p class="pr-vtime" style="margin: 0">20 min · Bezpłatnie · 3 najważniejsze poprawki</p>
+          </div>
+        </div>
+        <p class="pr-trust"><span class="pr-dot" style="margin-top: 0"></span>Od 2019 roku ufają mi kliniki, kancelarie i firmy usługowe.</p>
+      </div>
+    </header>
+
+    <main>
+      <section id="problem" class="pr-sec" style="padding-top: 80px">
+        <span class="pr-pool" aria-hidden="true" style="left: 6%; bottom: 2%; width: 560px; height: 320px"></span>
+        <span class="pr-pool" aria-hidden="true" style="left: 38%; bottom: 0; width: 520px; height: 300px"></span>
+        <span class="pr-pool" aria-hidden="true" style="right: 4%; bottom: 4%; width: 560px; height: 320px"></span>
+        <div class="wrap pr-problem">
+          <h2 class="disp pr-h2" style="max-width: 15em">Jesteś świetny w tym, co robisz. Twoja strona tego nie pokazuje.</h2>
+          <p class="pr-lead" style="max-width: 40em">
+            Większość firm usługowych traci klientów jeszcze przed pierwszą rozmową. Strona wygląda taniej niż usługa,
+            wolno ładuje się na telefonie, a przycisk rezerwacji trudno znaleźć. Posty wychodzą wtedy, gdy ktoś ma wolną
+            godzinę, a zapytania z 21:00 czekają do rana.
+          </p>
+          <p class="pr-strong">W tym czasie dzwonią do konkurencji z lepszą stroną.</p>
+          <ul class="glass pr-facts">
+            <li><span class="pr-dot"></span>Odwiedzający opuszczają wolną stronę w ciągu 3 sekund.</li>
+            <li><span class="pr-dot"></span>Zapytanie bez odpowiedzi przez kilka godzin trafia do tego, kto odpisze pierwszy.</li>
+            <li><span class="pr-dot"></span>Przestarzały wygląd sprawia, że ceny premium trudno uzasadnić.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="offers" class="pr-sec" style="padding-top: 60px">
+        <span class="pr-pool" aria-hidden="true" style="left: -4%; top: 22%; width: 760px; height: 620px"></span>
+        <span class="pr-pool" aria-hidden="true" style="right: -6%; top: 16%; width: 620px; height: 620px"></span>
+        <span class="pr-pool" aria-hidden="true" style="left: 30%; bottom: 0; width: 820px; height: 520px"></span>
+        <div class="wrap">
+          <div class="pr-offhead">
+            <h2 class="disp pr-h2">Wszystko, czego potrzebuje Twoja obecność w sieci, w rękach jednej osoby.</h2>
+            <p class="pr-lead" style="font-size: 17px">
+              Bez agencji, zespołu programistów i gonienia pięciu freelancerów. Projekt, treści i stałe ulepszenia
+              dostajesz od jednej osoby, która zna Twoją firmę.
+            </p>
+          </div>
+          <div class="pr-bento">
+            <article class="glass pr-tile wide" style="grid-area: w">
+              <div class="pr-mg mg-layers" aria-hidden="true">
+                <div class="ly-scene">
+                  <div class="ly-stack">
+                    <span class="ly-plane p1"></span>
+                    <span class="ly-plane p2">
+                      <span class="ly-b hi" style="left: 8%; top: 12%; width: 54%; height: 12%"></span>
+                      <span class="ly-b" style="left: 8%; top: 30%; width: 40%; height: 5%"></span>
+                      <span class="ly-b" style="left: 8%; top: 39%; width: 32%; height: 5%"></span>
+                      <span class="ly-b" style="left: 8%; top: 62%; width: 26%; height: 24%"></span>
+                      <span class="ly-b" style="left: 37%; top: 62%; width: 26%; height: 24%"></span>
+                      <span class="ly-b" style="left: 66%; top: 62%; width: 26%; height: 24%"></span>
+                    </span>
+                    <span class="ly-plane p3"><span class="ly-book">Umów</span></span>
+                  </div>
+                </div>
+              </div>
+              <div class="pr-tb">
+                <h3 class="pr-t" style="font-size: 26px">Strony premium</h3>
+                <p class="pr-d">
+                  Strona, która wygląda tak dobrze jak Twoja usługa i ma jeden cel: rezerwacje. Szybka na każdym
+                  telefonie, z jasnymi cenami i przyciskiem rezerwacji najwyżej 2 kliknięcia dalej.
+                </p>
+                <p class="pr-proof">
+                  <strong>+27%</strong><span>średnio więcej rezerwacji online w 90 dni od startu nowej strony. Strony ładują się w mniej niż 1,5 sekundy.</span>
+                </p>
+              </div>
+            </article>
+
+            <article class="glass pr-tile" style="grid-area: c">
+              <div class="pr-mg mg-fan" aria-hidden="true">
+                <span class="fan f1"></span>
+                <span class="fan f2"></span>
+                <span class="fan f3"></span>
+                <span class="fan f4"><b></b><i></i><i></i></span>
+                <span class="fan-chip"
+                  ><svg class="ic" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg>Według
+                  planu</span
+                >
+              </div>
+              <div class="pr-tb">
+                <h3 class="pr-t">Treści w stylu marki</h3>
+                <p class="pr-d">
+                  Posty, artykuły i landing page’e, które brzmią jak Ty i pasują do nowej strony. Planowane co miesiąc,
+                  napisane i zaprojektowane za Ciebie, publikowane według harmonogramu.
+                </p>
+                <p class="pr-proof"><strong>8–12</strong><span>gotowych postów miesięcznie. +35% wizyt na stronie z social mediów w 6 miesięcy.</span></p>
+              </div>
+            </article>
+
+            <article class="glass pr-tile" style="grid-area: r">
+              <div class="pr-mg mg-split" aria-hidden="true">
+                <span class="sp-chip">+18%</span>
+                <div class="sp-frame">
+                  <div class="sp-side"><span class="sp-tag">A</span><span class="sp-bar" style="height: 46%"></span></div>
+                  <div class="sp-side"><span class="sp-tag">B</span><span class="sp-bar b" style="height: 76%"></span></div>
+                  <span class="sp-handle"></span>
+                </div>
+              </div>
+              <div class="pr-tb">
+                <h3 class="pr-t">Więcej klientów z ruchu, który już masz</h3>
+                <p class="pr-d">Sprawdzam, gdzie odwiedzający rezygnują, testuję lepsze nagłówki, przyciski i kroki rezerwacji, i zostawiam to, co działa.</p>
+                <p class="pr-proof">
+                  <strong>+18%</strong><span>średnio więcej zapytań przy tej samej liczbie odwiedzin. Każda zmiana zmierzona, z krótkim raportem co miesiąc.</span>
+                </p>
+              </div>
+            </article>
+
+            <article class="glass pr-tile" style="grid-area: l">
+              <div class="pr-mg mg-ping" aria-hidden="true">
+                <span class="pg-ring"></span>
+                <span class="pg-ring r2"></span>
+                <span class="pg-ring r3"></span>
+                <span class="pg-core"><svg class="ic" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg>21:04</span>
+                <span class="pg-chip c1">Nowe zapytanie</span>
+                <span class="pg-chip c2">Odpowiedź</span>
+                <span class="pg-chip c3"><svg class="ic" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"></path></svg>Umówione</span>
+              </div>
+              <div class="pr-tb">
+                <h3 class="pr-t">Szybka odpowiedź na zapytania</h3>
+                <p class="pr-d">
+                  Żadne zapytanie nie czeka do rana. Asystent w stylu Twojej marki odpowiada na pytania ze strony
+                  i social mediów 24/7, zbiera dane i umawia wizytę lub rozmowę prosto w Twoim kalendarzu.
+                </p>
+                <p class="pr-proof">
+                  <strong>&lt; 5 min</strong><span>Odpowiedź na każde zapytanie w 5 minut, w dzień i w nocy. Mniej więcej co piąta rezerwacja przychodzi poza godzinami pracy.</span>
+                </p>
+              </div>
+            </article>
+
+            <article class="glass pr-tile" style="grid-area: d">
+              <div class="pr-mg mg-rail" aria-hidden="true">
+                <div class="rl-track">
+                  <span class="rl-run"
+                    ><span class="rl-env"
+                      ><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"></rect><path d="M4 7.5l8 6 8-6"></path></svg></span
+                  ></span>
+                </div>
+                <div class="rl-marks"><span>Mail</span><span>Dzień 1</span><span>Dzień 2</span></div>
+                <div class="rl-live"><span class="rl-toggle"><span class="rl-knob"></span></span>Online</div>
+              </div>
+              <div class="pr-tb">
+                <h3 class="pr-t">Obsługa „zrobione za Ciebie”</h3>
+                <p class="pr-d">
+                  Jeden roczny plan, jedna osoba do kontaktu. Potrzebujesz nowej podstrony, zmiany cen albo sezonowej
+                  promocji? Wyślij maila. W ciągu 2 dni roboczych jest online, bez briefowania programistów.
+                </p>
+                <p class="pr-proof">
+                  <strong>≤ 2 dni</strong><span>Zmiany online średnio w 2 dni robocze lub szybciej. 9 na 10 klientów przedłuża roczny plan.</span>
+                </p>
+              </div>
+            </article>
+          </div>
+          <ul class="lp-cards pl-spec">
+            <li>
+              <a class="glass lp-card pl-spec-card" href="/pl/social-media/">
+                <span class="pr-dur">Specjalizacja · Social media</span>
+                <h3 class="pr-t">Social media dla klinik i firm usługowych</h3>
+                <p class="pr-d">Plan, teksty, grafiki i publikacja około 4 razy w tygodniu. Case study: ×3,5 wejść na stronę z Instagrama i +25% konsultacji w 90 dni.</p>
+                <span class="pr-link">Zobacz ofertę i case study<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+              </a>
+            </li>
+            <li>
+              <a class="glass lp-card pl-spec-card" href="/pl/strony-dla-klinik/">
+                <span class="pr-dur">Specjalizacja · Strony WWW</span>
+                <h3 class="pr-t">Strony dla klinik i gabinetów</h3>
+                <p class="pr-d">Interaktywny cennik, profile lekarzy i rezerwacja najwyżej 2 kliknięcia dalej. Średnio +58% rezerwacji online w 90 dni.</p>
+                <span class="pr-link">Zobacz ofertę i realizacje<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="process" class="pr-sec" style="padding-top: 60px">
+        <div class="wrap">
+          <h2 class="disp pr-h2" style="max-width: 14em">Od przestarzałej strony do pełnego grafiku w trzech krokach.</h2>
+          <ol class="pr-steps">
+            <li>
+              <span class="pr-n" aria-hidden="true">1</span>
+              <h3 class="pr-t" style="font-size: 22px">Bezpłatny przegląd strony</h3>
+              <span class="pr-dur">20 minut</span>
+              <p class="pr-d" style="font-size: 16px">Oglądam Twoją stronę, social media i ścieżkę rezerwacji, i pokazuję 3 rzeczy, przez które tracisz najwięcej klientów.</p>
+            </li>
+            <li>
+              <span class="pr-n" aria-hidden="true">2</span>
+              <h3 class="pr-t" style="font-size: 22px">Nowa strona zbudowana wokół rezerwacji</h3>
+              <span class="pr-dur">4–6 tygodni</span>
+              <p class="pr-d" style="font-size: 16px">
+                Nowa strona premium z jasnymi cenami, szybkimi podstronami i prostą drogą do rezerwacji. Ty akceptujesz
+                projekt, ja zajmuję się resztą.
+              </p>
+            </li>
+            <li>
+              <span class="pr-n" aria-hidden="true">3</span>
+              <h3 class="pr-t" style="font-size: 22px">Wzrost na autopilocie</h3>
+              <span class="pr-dur">Na bieżąco</span>
+              <p class="pr-d" style="font-size: 16px">
+                Treści, ulepszenia i aktualizacje co miesiąc. Piszesz maila, zmiana jest zrobiona, a efekty widzisz
+                w krótkim raporcie miesięcznym.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="results" class="pr-sec" style="padding-top: 60px">
+        <span class="pr-pool" aria-hidden="true" style="left: 8%; top: 6%; width: 620px; height: 360px"></span>
+        <span class="pr-pool" aria-hidden="true" style="right: 6%; top: 4%; width: 620px; height: 380px"></span>
+        <span class="pr-pool" aria-hidden="true" style="left: 20%; top: 50%; width: 820px; height: 520px"></span>
+        <div class="wrap">
+          <h2 class="disp pr-h2">Efekty, nie tylko ładna strona.</h2>
+          <ul class="glass pr-stats">
+            <li><span class="pr-num">+27%</span><p>więcej rezerwacji online w 90 dni</p></li>
+            <li><span class="pr-num">+18%</span><p>więcej zapytań z tego samego ruchu</p></li>
+            <li><span class="pr-num">&lt;5<small>min</small></span><p>czas odpowiedzi na każde zapytanie, 24/7</p></li>
+            <li><span class="pr-num">30+</span><p>obsłużonych firm</p></li>
+          </ul>
+
+          <ul class="pr-cases">
+            <!-- Case 01 — medical clinic redesign, before/after -->
+            <li class="glass pr-case">
+              <div class="pr-case-tb" style="padding-bottom: 6px">
+                <div class="pr-case-head">
+                  <div class="pr-case-id">
+                    <span class="pr-dur">Kliniki medyczne · Nowa strona · Rezerwacje</span>
+                    <h3 class="pr-t">Nowa strona i ścieżka rezerwacji</h3>
+                  </div>
+                  <div class="pr-case-kpi">
+                    <span class="pr-num">+58%</span>
+                    <span>rezerwacji wizyt online w 90 dni</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pr-cmp">
+                <figure class="pr-shot">
+                  <div class="compare" data-compare>
+                    <img
+                      class="compare__img"
+                      src="/portfolio/clinic-after.webp"
+                      width="1400"
+                      height="1417"
+                      loading="lazy"
+                      decoding="async"
+                      draggable="false"
+                      alt="Strona główna kliniki po zmianie: jasny nagłówek z przyciskiem umówienia wizyty i numerem telefonu na wierzchu."
+                    />
+                    <img
+                      class="compare__img compare__img--before"
+                      src="/portfolio/clinic-before.webp"
+                      width="1400"
+                      height="1417"
+                      loading="lazy"
+                      decoding="async"
+                      draggable="false"
+                      alt="Strona główna kliniki przed zmianą: ciemny slider zdjęć z drobnym, nieczytelnym tekstem."
+                    />
+                    <span class="compare__tag compare__tag--before">Przed</span>
+                    <span class="compare__tag compare__tag--after">Po</span>
+                    <div
+                      class="compare__handle"
+                      role="slider"
+                      tabindex="0"
+                      aria-valuemin="0"
+                      aria-valuemax="100"
+                      aria-valuenow="50"
+                      aria-label="Przeciągnij, aby porównać przed i po"
+                    >
+                      <span class="compare__grip" aria-hidden="true"></span>
+                    </div>
+                  </div>
+                  <figcaption>Klinika zdrowia kobiet · strona główna</figcaption>
+                </figure>
+                <figure class="pr-shot">
+                  <div class="compare" data-compare>
+                    <img
+                      class="compare__img"
+                      src="/portfolio/plastic-surgery-after.webp"
+                      width="1400"
+                      height="1417"
+                      loading="lazy"
+                      decoding="async"
+                      draggable="false"
+                      alt="Strona kliniki chirurgii plastycznej po zmianie: sekcja o klinice z zabiegami, zdjęciami i najważniejszymi liczbami."
+                    />
+                    <img
+                      class="compare__img compare__img--before"
+                      src="/portfolio/plastic-surgery-before.webp"
+                      width="1400"
+                      height="1417"
+                      loading="lazy"
+                      decoding="async"
+                      draggable="false"
+                      alt="Strona kliniki chirurgii plastycznej przed zmianą: gęste bloki tekstu i zewnętrzny widżet rezerwacji."
+                    />
+                    <span class="compare__tag compare__tag--before">Przed</span>
+                    <span class="compare__tag compare__tag--after">Po</span>
+                    <div
+                      class="compare__handle"
+                      role="slider"
+                      tabindex="0"
+                      aria-valuemin="0"
+                      aria-valuemax="100"
+                      aria-valuenow="50"
+                      aria-label="Przeciągnij, aby porównać przed i po"
+                    >
+                      <span class="compare__grip" aria-hidden="true"></span>
+                    </div>
+                  </div>
+                  <figcaption>Klinika chirurgii plastycznej · o klinice</figcaption>
+                </figure>
+              </div>
+              <div class="pr-case-tb">
+                <div class="pr-case-body">
+                  <dl class="pr-notes">
+                    <div>
+                      <dt>Problem</dt>
+                      <dd>
+                        Stara strona ukrywała to, po co przychodzili pacjenci. Ściany tekstu, brak jasnej drogi do wizyty
+                        i nic, co oddawałoby standard opieki w klinice.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Rozwiązanie</dt>
+                      <dd>
+                        Strona zbudowana wokół wizyty: usługi pogrupowane tak, jak pytają pacjenci, zdjęcia prawdziwych
+                        gabinetów i zespołu oraz rezerwacja w zasięgu ręki na każdym ekranie.
+                      </dd>
+                    </div>
+                  </dl>
+                  <ul class="pr-receipts">
+                    <li><b>+41%</b><span>dłuższy średni czas na stronie</span></li>
+                    <li><b>−34%</b><span>współczynnika odrzuceń</span></li>
+                    <li><b>2 kliknięcia</b><span>z każdej podstrony do rezerwacji</span></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+
+            <!-- Case 02 — plastic surgery clinic social media posts -->
+            <li class="glass pr-case">
+              <div class="pr-case-tb" style="padding-bottom: 6px">
+                <div class="pr-case-head">
+                  <div class="pr-case-id">
+                    <span class="pr-dur">Klinika chirurgii plastycznej · Social media · Treści</span>
+                    <h3 class="pr-t">Posty w stylu marki kliniki</h3>
+                  </div>
+                  <div class="pr-case-kpi">
+                    <span class="pr-num">×2</span>
+                    <span>tygodniowy zasięg profilu w 90 dni</span>
+                  </div>
+                </div>
+              </div>
+              <ul class="pr-posts">
+                <li>
+                  <figure class="pr-shot">
+                    <img
+                      src="/portfolio/social-post-01-brand.webp"
+                      width="600"
+                      height="750"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Post wizerunkowy: portret na różowym tle z hasłem „Sztuka piękna. Precyzja leczenia.”"
+                    />
+                    <figcaption>Marka</figcaption>
+                  </figure>
+                </li>
+                <li>
+                  <figure class="pr-shot">
+                    <img
+                      src="/portfolio/social-post-02-offer.webp"
+                      width="600"
+                      height="750"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Post o zabiegu: plastyka powiek, z krótkim opisem i zachętą „Umów konsultację”."
+                    />
+                    <figcaption>Zabieg</figcaption>
+                  </figure>
+                </li>
+                <li>
+                  <figure class="pr-shot">
+                    <img
+                      src="/portfolio/social-post-03-treatment.webp"
+                      width="600"
+                      height="750"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Slajd karuzeli „Krok po kroku”: konsultacja, kwalifikacja, zabieg i opieka po zabiegu."
+                    />
+                    <figcaption>Ścieżka pacjenta</figcaption>
+                  </figure>
+                </li>
+                <li>
+                  <figure class="pr-shot">
+                    <img
+                      src="/portfolio/social-post-04-doctor.webp"
+                      width="600"
+                      height="750"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Post przedstawiający chirurga plastycznego kliniki, z krótkim cytatem."
+                    />
+                    <figcaption>Zespół</figcaption>
+                  </figure>
+                </li>
+              </ul>
+              <div class="pr-case-tb">
+                <div class="pr-case-body">
+                  <dl class="pr-notes">
+                    <div>
+                      <dt>Problem</dt>
+                      <dd>
+                        Posty wyglądały amatorsko i nie oddawały standardu kliniki. Wychodziły, gdy ktoś miał wolną godzinę,
+                        więc przez całe tygodnie nie działo się nic.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Rozwiązanie</dt>
+                      <dd>
+                        Eleganckie treści spójne z nową stroną, napisane i zaprojektowane dla kliniki. Zrobione za zespół
+                        i publikowane 4 razy w tygodniu, co tydzień.
+                      </dd>
+                    </div>
+                  </dl>
+                  <!-- Wyniki z case study: /pl/social-media/ -->
+                  <ul class="pr-receipts">
+                    <li><b>×3,5</b><span>wejść na stronę z Instagrama</span></li>
+                    <li><b>×3</b><span>zapisów postów</span></li>
+                    <li><b>+25%</b><span>konsultacji umówionych z Instagrama</span></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+
+            <!-- Case 03 — beauty clinic flat pricing -->
+            <li class="glass pr-case split">
+              <figure class="pr-shot">
+                <img
+                  src="/portfolio/clinic-pricing.webp"
+                  width="1200"
+                  height="1212"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Cennik kliniki: jedna przeszukiwalna lista konsultacji i zabiegów z cenami."
+                />
+              </figure>
+              <div class="pr-case-tb">
+                <div class="pr-case-head">
+                  <div class="pr-case-id">
+                    <span class="pr-dur">Klinika urody · Cennik · Rezerwacje</span>
+                    <h3 class="pr-t">Interaktywny cennik</h3>
+                  </div>
+                  <div class="pr-case-kpi">
+                    <span class="pr-num">+44%</span>
+                    <span>rezerwacji online w 90 dni</span>
+                  </div>
+                </div>
+                <div class="pr-case-body">
+                  <dl class="pr-notes">
+                    <div>
+                      <dt>Problem</dt>
+                      <dd>
+                        Ceny ponad 120 zabiegów były rozrzucone po plikach PDF i podstronach. Kto chciał poznać koszt jednego
+                        zabiegu, musiał zadzwonić, a większość nigdy tego nie zrobiła.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Rozwiązanie</dt>
+                      <dd>
+                        Jeden przejrzysty, przeszukiwalny cennik. Wszystkie zabiegi i specjaliści na jednej stronie,
+                        a rezerwacja jedno dotknięcie od każdej pozycji.
+                      </dd>
+                    </div>
+                  </dl>
+                  <ul class="pr-receipts">
+                    <li><b>5 → 1</b><span>kliknięć do rezerwacji wizyty</span></li>
+                    <li><b>120+</b><span>cen na jednej stronie</span></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+
+            <!-- Case 04 — SaaS speed rebuild (anonymized) -->
+            <li class="glass pr-case">
+              <div class="pr-case-tb" style="padding-bottom: 6px">
+                <div class="pr-case-head">
+                  <div class="pr-case-id">
+                    <span class="pr-dur">Oprogramowanie B2B · Szybkość · Konwersja</span>
+                    <h3 class="pr-t">Przyspieszenie stron sprzedażowych</h3>
+                  </div>
+                  <div class="pr-case-kpi">
+                    <span class="pr-num">+34%</span>
+                    <span>współczynnika konwersji w 90 dni</span>
+                  </div>
+                </div>
+              </div>
+              <figure class="pr-shot">
+                <img
+                  src="/portfolio/saas-performance-rebuild.webp"
+                  width="1600"
+                  height="550"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Przebudowany landing page obok raportu Lighthouse: wydajność 96, LCP 0,7 s."
+                />
+              </figure>
+              <div class="pr-case-tb">
+                <div class="pr-case-body">
+                  <dl class="pr-notes">
+                    <div>
+                      <dt>Problem</dt>
+                      <dd>
+                        Strony, które miały sprzedawać, były najwolniejsze w całym serwisie. Każda dodatkowa sekunda
+                        ładowania kosztowała utracone rejestracje.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Rozwiązanie</dt>
+                      <dd>
+                        Przebudowałem najważniejsze strony pod kątem szybkości: ładowanie o 69% szybsze, główna treść na
+                        ekranie w mniej niż sekundę i nic, co zamraża stronę.
+                      </dd>
+                    </div>
+                  </dl>
+                  <ul class="pr-receipts">
+                    <li><b>0,7 s</b><span>do pojawienia się głównej treści</span></li>
+                    <li><b>0 ms</b><span>czasu blokowania</span></li>
+                    <li><b>96</b><span>wynik szybkości w Lighthouse</span></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+          </ul>
+
+          <figure class="pr-quote">
+            <blockquote>
+              „To nie była tylko nowa strona. Zmieniło się to, jak pacjenci nas znajdują. Zapytań jest więcej, a te,
+              które dostajemy, są naprawdę warte naszego czasu.”
+            </blockquote>
+            <figcaption><span class="pr-dot" style="margin-top: 0"></span><span><b class="pr-ink">Właścicielka</b>, klinika medyczna</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="about" class="pr-sec" style="padding-top: 60px">
+        <div class="wrap pr-about">
+          <div class="pr-portrait pr-ring">
+            <img
+              src="/krzysztof-dabrowski.webp"
+              width="660"
+              height="878"
+              loading="lazy"
+              decoding="async"
+              alt="Krzysztof Dąbrowski, uśmiechnięty, w białej koszuli, na zewnątrz."
+            />
+            <span class="glass pr-plabel">Krzysztof Dąbrowski · Założyciel</span>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 22px">
+            <h2 class="disp pr-h2" style="font-size: clamp(38px, 4.8vw, 68px)">Cześć, jestem Krzysztof.</h2>
+            <p class="pr-lead pr-lead-hi">
+              Jestem projektantem i programistą. Pomagam firmom zdobywać więcej klientów dzięki stronie i social mediom.
+              Od 2019 roku pracuję z klinikami, kancelariami i firmami technologicznymi. Moi klienci z planem rocznym nie
+              potrzebują ani programistów, ani działu marketingu: wysyłają maila i sprawa jest załatwiona.
+            </p>
+            <p class="pr-lead">Zawsze pracujesz bezpośrednio ze mną, od pierwszego przeglądu po każdą aktualizację. Bez opiekunów klienta i przekazywania zadań dalej.</p>
+            <a href="https://www.linkedin.com/" class="pr-link" target="_blank" rel="noopener"
+              >Napisz do mnie na LinkedIn<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L16 8M9.5 8H16v6.5"></path></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="pr-sec" style="padding-top: 40px">
+        <div class="wrap pr-qa">
+          <aside id="review" class="glass pr-review">
+            <div style="display: flex; align-items: center; gap: 14px">
+              <span class="pr-play pr-ring" aria-hidden="true"><svg class="ic fill" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"></path></svg></span>
+              <span class="pr-vtime">Krótkie nagranie, około 5 minut</span>
+            </div>
+            <h2 class="disp" style="margin: 0; font-size: clamp(22px, 2vw, 28px); line-height: 1.12">Nie chcesz jeszcze rozmawiać? Odbierz bezpłatną analizę wideo.</h2>
+            <p class="pr-d" style="font-size: 16px">
+              Wyślij adres swojej strony. W ciągu 3 dni roboczych dostaniesz krótkie, około 5-minutowe nagranie z 3
+              najważniejszymi poprawkami, które przyniosą Ci więcej klientów. Bezpłatnie, bez rozmowy i bez presji zakupu.
+            </p>
+            <form class="pr-form" action="https://submit-form.com/nF9PeLkU9" method="POST" data-review-form="home-pl">
+              <input type="hidden" name="form" value="video_review" />
+              <div class="pr-field">
+                <label for="pr-site">Adres Twojej strony</label>
+                <input
+                  id="pr-site"
+                  class="pr-input"
+                  type="text"
+                  name="site_url"
+                  inputmode="url"
+                  autocomplete="url"
+                  autocapitalize="off"
+                  spellcheck="false"
+                  placeholder="twojaklinika.pl"
+                  required
+                />
+              </div>
+              <div class="pr-field">
+                <label for="pr-email">Twój adres e-mail</label>
+                <input id="pr-email" class="pr-input" type="email" name="email" autocomplete="email" placeholder="ty@twojaklinika.pl" required />
+              </div>
+              <button type="submit" class="btn btn-ink" style="width: 100%">Wyślij mi bezpłatną analizę</button>
+              <p class="pr-status" role="status" aria-live="polite" data-form-status></p>
+            </form>
+          </aside>
+          <div class="pr-faq">
+            <h2 class="disp pr-h2" style="font-size: clamp(30px, 3.3vw, 48px); margin-bottom: 16px">FAQ</h2>
+            <details open>
+              <summary>Czy muszę znać się na technice?<span class="pr-pm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span></summary>
+              <p>Nie. Wysyłasz maila zwykłymi słowami, a resztą zajmuję się ja.</p>
+            </details>
+            <details>
+              <summary>Kiedy zobaczę efekty?<span class="pr-pm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span></summary>
+              <p>Większość klientów widzi więcej rezerwacji w ciągu 90 dni od startu nowej strony. Comiesięczne ulepszenia sprawiają, że wyniki dalej rosną.</p>
+            </details>
+            <details>
+              <summary>Czy możesz pracować na mojej obecnej stronie?<span class="pr-pm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span></summary>
+              <p>Tak. Jeśli pełna przebudowa nie jest jeszcze potrzebna, zaczynam od szybkich zmian: szybkości, wezwań do działania i ścieżki rezerwacji.</p>
+            </details>
+            <details>
+              <summary>A jeśli już sam publikuję w social mediach?<span class="pr-pm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span></summary>
+              <p>Świetnie. Mogę przejąć wszystko albo tylko uzupełnić luki, żeby posty były regularne i spójne ze stroną.</p>
+            </details>
+            <details>
+              <summary>Czy wiążę się na długo?<span class="pr-pm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span></summary>
+              <p>Plan roczny odnawia się raz w roku, a strona i treści należą do Ciebie niezależnie od Twojej decyzji.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="book" class="pr-final">
+        <span class="pr-orb pr-ring" aria-hidden="true"></span>
+        <span class="pr-orbc" aria-hidden="true"></span>
+        <div class="wrap" style="position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 26px">
+          <h2 class="disp pr-h2" style="max-width: 12em">Gotowy na stronę, która przyprowadza klientów?</h2>
+          <p class="pr-lead" style="text-align: center; color: #c3c9d6; max-width: 32em">
+            Umów bezpłatny, 20-minutowy przegląd. Wyjdziesz z 3 najważniejszymi poprawkami dla swojej strony, niezależnie
+            od tego, czy zaczniemy współpracę.
+          </p>
+          <a href="#book" class="btn btn-pearl" style="min-height: 58px; padding: 0 34px; font-size: 16px" data-booking-cta="final">Umów bezpłatny przegląd</a>
+          <a href="#review" class="pr-link" style="color: #f7f8fa; text-decoration-color: rgba(247, 248, 250, 0.4)" data-review-cta="final"
+            >Wolisz nie rozmawiać? Odbierz bezpłatną analizę wideo.</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="pr-footer">
+      <div class="wrap pr-ftop">
+        <span class="pr-logo" style="font-size: 15px">subsecond</span>
+        <nav aria-label="Stopka">
+          <a href="#offers">Usługi</a>
+          <a href="/pl/social-media/">Social media</a>
+          <a href="/pl/strony-dla-klinik/">Strony dla klinik</a>
+          <a href="#results">Efekty</a>
+          <a href="#faq">FAQ</a>
+          <a href="/" hreflang="en" lang="en">English</a>
+          <a href="mailto:hello@subsecond.app">hello@subsecond.app</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        </nav>
+        <span>© <span id="footer-year">2026</span> Subsecond</span>
+      </div>
+      <span class="pr-giant" aria-hidden="true">subsecond</span>
+    </footer>
+
+    <!-- Booking modal -->
+    <div class="calendly-modal-overlay" id="calendlyModal" role="dialog" aria-modal="true" aria-label="Umów bezpłatny przegląd">
+      <button type="button" class="calendly-modal-close" id="calendly-modal-close" aria-label="Zamknij kalendarz">&times;</button>
+      <div class="calendly-modal">
+        <div
+          class="calendly-inline-widget"
+          id="calendly-inline-widget"
+          data-calendly-embed="modal"
+          data-calendly-lazy="manual"
+          data-auto-load="false"
+        ></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/site.ts"></script>
+  </body>
+</html>

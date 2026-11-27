@@ -21,7 +21,11 @@ npm test         # run unit tests
 ## Structure
 
 - `index.html` + `src/styles/b.css` — homepage (EN only, CSS-only animation)
-- `src/site.ts` — homepage entry: attribution, GA4/pixel page view, booking modal, before/after sliders, video review form
+- `pl/index.html` — Polish homepage (`/pl/`), a translation of `index.html` plus cards linking to the two PL landing pages; the EN/PL switch in each nav links the two homepages (`hreflang` alternates in both heads)
+- `pl/social-media/index.html` — PL landing page for social media (`/pl/social-media/`), built around the plastic surgery clinic case study (before/after table, best post, ROI)
+- `pl/strony-dla-klinik/index.html` — PL landing page for clinic websites (`/pl/strony-dla-klinik/`)
+- `src/i18n.ts` — script-generated text (form and calendar status, cookie notice, theme toggle label) follows `<html lang>`
+- `src/site.ts` — entry for the homepages and PL landing pages: attribution, GA4/pixel page view, booking modal, before/after sliders, video review form
 - `src/forms.ts` — free video review form: JSON post to Formspark with UTMs, inline success/error, `video_review_submit` GA4 event
 - `src/botpoison.ts` — Botpoison spam protection for both Formspark forms; solving starts when a visitor focuses a form
 - `src/styles/widgets.css` — booking modal, Calendly loading state, cookie notice and slider, themed via `--w-*` properties

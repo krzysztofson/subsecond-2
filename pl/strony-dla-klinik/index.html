@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Strony internetowe dla klinik i gabinetów — subsecond</title>
+    <meta
+      name="description"
+      content="Strona kliniki, przez którą pacjenci sami umawiają wizyty: interaktywny cennik, profile lekarzy i rezerwacja najwyżej 2 kliknięcia dalej. Średnio +58% rezerwacji online w 90 dni."
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="https://subsecond.app/pl/strony-dla-klinik/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:url" content="https://subsecond.app/pl/strony-dla-klinik/" />
+    <meta property="og:title" content="Strona kliniki, przez którą pacjenci sami umawiają wizyty" />
+    <meta
+      property="og:description"
+      content="Interaktywny cennik, profile lekarzy i rezerwacja na każdym ekranie. Średnio +58% rezerwacji online w 90 dni od startu."
+    />
+    <meta property="og:image" content="https://subsecond.app/portfolio/artisan-hero.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://assets.calendly.com" />
+    <link rel="preconnect" href="https://calendly.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Unbounded:wght@300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/widgets.css" />
+    <link rel="stylesheet" href="/src/styles/b.css" />
+  </head>
+  <body class="pr" data-page="clinic-websites-pl" data-page-name="Clinic websites LP (PL)">
+    <script>
+      // Pick Pearl (light) or Onyx (dark) before first paint; src/theme.ts takes over after load.
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem('subsecond-b-theme'); } catch (e) {}
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        if (t === 'dark') document.body.classList.add('t-onyx');
+        document.documentElement.style.colorScheme = t;
+      })();
+    </script>
+    <header id="top" class="pr-hero">
+      <div class="pr-light" aria-hidden="true"></div>
+      <nav class="glass pr-nav" aria-label="Główna">
+        <a href="/pl/" class="pr-logo">subsecond</a>
+        <div class="pr-links">
+          <a href="#realizacja">Realizacja</a>
+          <a href="#moduly">Co dostajesz</a>
+          <a href="#efekty">Efekty</a>
+          <a href="/pl/social-media/">Social media</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="pr-lang" role="group" aria-label="Język">
+          <a href="/" hreflang="en" lang="en" data-lang-switch="en">EN</a><a href="/pl/strony-dla-klinik/" hreflang="pl" aria-current="page">PL</a>
+        </div>
+        <button type="button" class="pr-theme" data-theme-toggle aria-label="Włącz tryb ciemny">
+          <svg class="ic i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg
+          ><svg class="ic i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"></path></svg>
+        </button>
+        <a href="#book" class="btn btn-ink" style="min-height: 44px; padding: 0 18px; font-size: 14px" data-booking-cta="nav">Umów przegląd</a>
+      </nav>
+      <div class="wrap lp-hero">
+        <div class="lp-hero-copy">
+          <span class="lp-kicker"><span class="pr-dot" style="margin-top: 0"></span>Strony dla klinik i gabinetów</span>
+          <h1 class="disp pr-h1">
+            <span style="display: block">Strona kliniki, przez którą pacjenci</span
+            ><span class="pr-h1-acc" style="display: block">sami umawiają wizyty.</span>
+          </h1>
+          <p class="pr-sub">
+            Pacjenci wybierają specjalistę często wieczorem, na telefonie. Jeśli w kilka sekund nie znajdą ceny zabiegu i
+            drogi do wizyty, wybierają kogoś innego. Projektuję strony, które wyglądają tak profesjonalnie jak Twoja
+            klinika i prowadzą prosto do rezerwacji.
+          </p>
+          <div class="pr-ctas">
+            <a href="#book" class="btn btn-ink" data-booking-cta="hero"
+              ><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg
+              >Umów bezpłatny przegląd strony</a
+            >
+            <a href="#realizacja" class="pr-link">Zobacz realizację kliniki</a>
+          </div>
+        </div>
+        <figure class="glass lp-frame">
+          <img
+            src="/portfolio/artisan-hero.webp"
+            width="1400"
+            height="888"
+            fetchpriority="high"
+            decoding="async"
+            alt="Strona główna kliniki chirurgii plastycznej: hasło „Sztuka piękna. Precyzja leczenia.” i przycisk umówienia konsultacji."
+          />
+          <figcaption>Klinika chirurgii plastycznej i medycyny estetycznej · strona główna</figcaption>
+        </figure>
+      </div>
+    </header>
+
+    <main>
+      <section class="pr-sec" style="padding-top: 40px">
+        <div class="wrap">
+          <ul class="glass pr-stats" style="margin-top: 0">
+            <li><span class="pr-num">+58%</span><p>rezerwacji wizyt online w 90 dni</p></li>
+            <li><span class="pr-num">+41%</span><p>dłuższy średni czas na stronie</p></li>
+            <li><span class="pr-num">−34%</span><p>współczynnika odrzuceń</p></li>
+            <li><span class="pr-num">2</span><p>kliknięcia z każdej podstrony do rezerwacji</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="problem" class="pr-sec" style="padding-top: 40px">
+        <span class="pr-pool" aria-hidden="true" style="left: 6%; bottom: 2%; width: 560px; height: 320px"></span>
+        <span class="pr-pool" aria-hidden="true" style="right: 4%; bottom: 4%; width: 560px; height: 320px"></span>
+        <div class="wrap pr-problem">
+          <h2 class="disp pr-h2" style="max-width: 16em">Twoja klinika jest lepsza niż jej strona.</h2>
+          <p class="pr-lead" style="max-width: 40em">
+            To najczęstsze powody, dla których pacjent zamyka stronę, zanim zadzwoni:
+          </p>
+          <ul class="glass pr-facts">
+            <li><span class="pr-dot"></span>Ściany tekstu zamiast jasnej informacji: co, dla kogo i za ile.</li>
+            <li><span class="pr-dot"></span>Ceny ukryte w plikach PDF albo rozrzucone po podstronach.</li>
+            <li><span class="pr-dot"></span>Brak widocznego „Umów wizytę” i zdjęcia z banku zamiast prawdziwego zespołu.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="realizacja" class="pr-sec" style="padding-top: 60px">
+        <span class="pr-pool" aria-hidden="true" style="left: 8%; top: 6%; width: 620px; height: 360px"></span>
+        <span class="pr-pool" aria-hidden="true" style="right: 6%; top: 40%; width: 620px; height: 380px"></span>
+        <div class="wrap">
+          <div class="lp-head">
+            <span class="pr-dur">Realizacja · Klinika chirurgii plastycznej i medycyny estetycznej · Warszawa</span>
+            <h2 class="disp pr-h2" style="max-width: 18em">11 specjalistów, 70+ zabiegów, 2 adresy. Jedna jasna droga do wizyty.</h2>
+            <p class="pr-lead" style="max-width: 44em">
+              Stronę zbudowałem wokół wizyty: zabiegi pogrupowane tak, jak pytają pacjenci, cennik z orientacyjnymi
+              kwotami, prawdziwi lekarze z biogramami i rezerwacja w zasięgu ręki na każdym ekranie. Do strony dopasowałem
+              posty w social mediach, żeby całość mówiła jednym głosem.
+            </p>
+          </div>
+          <ul class="lp-gallery">
+            <li>
+              <figure class="pr-shot">
+                <img src="/portfolio/artisan-pricing.webp" width="1400" height="1132" loading="lazy" decoding="async" alt="Sekcja zabiegów na twarz z listą procedur i widełkami cen, np. korekcja powiek górnych 10 000–12 000 zł." />
+                <figcaption>Zabiegi z cenami zamiast pliku PDF</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="pr-shot">
+                <img src="/portfolio/artisan-team.webp" width="1400" height="1423" loading="lazy" decoding="async" alt="Sekcja „Ludzie, którzy operują”: biogram chirurga plastycznego i zdjęcia pozostałych specjalistów z przyciskami umówienia wizyty." />
+                <figcaption>Lekarze z biogramami i przyciskiem „Umów wizytę”</figcaption>
+              </figure>
+            </li>
+            <li class="wide">
+              <figure class="pr-shot">
+                <img src="/portfolio/artisan-process.webp" width="1400" height="685" loading="lazy" decoding="async" alt="Sekcja „Od rozmowy do rezultatu”: konsultacja, plan leczenia, zabieg i opieka po zabiegu." />
+                <figcaption>Ścieżka pacjenta: od konsultacji do opieki po zabiegu</figcaption>
+              </figure>
+            </li>
+          </ul>
+
+          <article class="glass pr-case" style="margin-top: 18px">
+            <div class="pr-case-tb">
+              <div class="pr-case-head">
+                <div class="pr-case-id">
+                  <span class="pr-dur">Strona + social media · 90 dni</span>
+                  <h3 class="pr-t">Co się zmieniło na stronie, gdy ruszyła spójna komunikacja</h3>
+                </div>
+                <div class="pr-case-kpi">
+                  <span class="pr-num">+62%</span>
+                  <span>wyświetleń podstron zabiegowych</span>
+                </div>
+              </div>
+              <ul class="pr-receipts">
+                <li><b>+45%</b><span>ruchu organicznego (SEO)</span></li>
+                <li><b>2:15</b><span>średni czas na stronie zamiast 55 s (ruch z IG)</span></li>
+                <li><b>68 → 44%</b><span>współczynnik odrzuceń (ruch z IG)</span></li>
+                <li><b>+35%</b><span>wypełnionych formularzy</span></li>
+                <li><b>+50%</b><span>kliknięć w telefon i mapę</span></li>
+              </ul>
+              <p class="pr-d">
+                Pełne case study komunikacji tej kliniki, z tabelą wyników i postem, który zadziałał najlepiej:
+                <a class="pr-link" href="/pl/social-media/#case" style="min-height: 0">social media dla klinik</a>.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="efekty" class="pr-sec" style="padding-top: 60px">
+        <div class="wrap">
+          <h2 class="disp pr-h2" style="margin-bottom: 18px">Przed i po. Przeciągnij suwak.</h2>
+          <ul class="pr-cases" style="margin-top: 0">
+            <li class="glass pr-case">
+              <div class="pr-case-tb" style="padding-bottom: 6px">
+                <div class="pr-case-head">
+                  <div class="pr-case-id">
+                    <span class="pr-dur">Kliniki medyczne · Nowa strona · Rezerwacje</span>
+                    <h3 class="pr-t">Nowa strona i ścieżka rezerwacji</h3>
+                  </div>
+                  <div class="pr-case-kpi">
+                    <span class="pr-num">+58%</span>
+                    <span>rezerwacji wizyt online w 90 dni</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pr-cmp">
+                <figure class="pr-shot">
+                  <div class="compare" data-compare>
+                    <img class="compare__img" src="/portfolio/clinic-after.webp" width="1400" height="1417" loading="lazy" decoding="async" draggable="false" alt="Strona główna kliniki po zmianie: jasny nagłówek z przyciskiem umówienia wizyty i numerem telefonu na wierzchu." />
+                    <img class="compare__img compare__img--before" src="/portfolio/clinic-before.webp" width="1400" height="1417" loading="lazy" decoding="async" draggable="false" alt="Strona główna kliniki przed zmianą: ciemny slider zdjęć z drobnym, nieczytelnym tekstem." />
+                    <span class="compare__tag compare__tag--before">Przed</span>
+                    <span class="compare__tag compare__tag--after">Po</span>
+                    <div class="compare__handle" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="Przeciągnij, aby porównać przed i po">
+                      <span class="compare__grip" aria-hidden="true"></span>
+                    </div>
+                  </div>
+                  <figcaption>Klinika zdrowia kobiet · strona główna</figcaption>
+                </figure>
+                <figure class="pr-shot">
+                  <div class="compare" data-compare>
+                    <img class="compare__img" src="/portfolio/plastic-surgery-after.webp" width="1400" height="1417" loading="lazy" decoding="async" draggable="false" alt="Strona kliniki chirurgii plastycznej po zmianie: sekcja o klinice z zabiegami, zdjęciami i najważniejszymi liczbami." />
+                    <img class="compare__img compare__img--before" src="/portfolio/plastic-surgery-before.webp" width="1400" height="1417" loading="lazy" decoding="async" draggable="false" alt="Strona kliniki chirurgii plastycznej przed zmianą: gęste bloki tekstu i zewnętrzny widżet rezerwacji." />
+                    <span class="compare__tag compare__tag--before">Przed</span>
+                    <span class="compare__tag compare__tag--after">Po</span>
+                    <div class="compare__handle" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="Przeciągnij, aby porównać przed i po">
+                      <span class="compare__grip" aria-hidden="true"></span>
+                    </div>
+                  </div>
+                  <figcaption>Klinika chirurgii plastycznej · o klinice</figcaption>
+                </figure>
+              </div>
+              <div class="pr-case-tb">
+                <div class="pr-case-body">
+                  <dl class="pr-notes">
+                    <div>
+                      <dt>Problem</dt>
+                      <dd>Stara strona ukrywała to, po co przychodzili pacjenci. Ściany tekstu, brak jasnej drogi do wizyty i nic, co oddawałoby standard opieki w klinice.</dd>
+                    </div>
+                    <div>
+                      <dt>Rozwiązanie</dt>
+                      <dd>Strona zbudowana wokół wizyty: usługi pogrupowane tak, jak pytają pacjenci, zdjęcia prawdziwych gabinetów i zespołu oraz rezerwacja w zasięgu ręki na każdym ekranie.</dd>
+                    </div>
+                  </dl>
+                  <ul class="pr-receipts">
+                    <li><b>+41%</b><span>dłuższy średni czas na stronie</span></li>
+                    <li><b>−34%</b><span>współczynnika odrzuceń</span></li>
+                    <li><b>2 kliknięcia</b><span>z każdej podstrony do rezerwacji</span></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+
+            <li class="glass pr-case split">
+              <figure class="pr-shot">
+                <img src="/portfolio/clinic-pricing.webp" width="1200" height="1212" loading="lazy" decoding="async" alt="Cennik kliniki: jedna przeszukiwalna lista konsultacji i zabiegów z cenami." />
+              </figure>
+              <div class="pr-case-tb">
+                <div class="pr-case-head">
+                  <div class="pr-case-id">
+                    <span class="pr-dur">Klinika urody · Cennik · Rezerwacje</span>
+                    <h3 class="pr-t">Interaktywny cennik zamiast plików PDF</h3>
+                  </div>
+                  <div class="pr-case-kpi">
+                    <span class="pr-num">+44%</span>
+                    <span>rezerwacji online w 90 dni</span>
+                  </div>
+                </div>
+                <div class="pr-case-body">
+                  <dl class="pr-notes">
+                    <div>
+                      <dt>Problem</dt>
+                      <dd>Ceny ponad 120 zabiegów były rozrzucone po plikach PDF i podstronach. Kto chciał poznać koszt jednego zabiegu, musiał zadzwonić, a większość nigdy tego nie zrobiła.</dd>
+                    </div>
+                    <div>
+                      <dt>Rozwiązanie</dt>
+                      <dd>Jeden przejrzysty, przeszukiwalny cennik. Wszystkie zabiegi i specjaliści na jednej stronie, a rezerwacja jedno dotknięcie od każdej pozycji.</dd>
+                    </div>
+                  </dl>
+                  <ul class="pr-receipts">
+                    <li><b>5 → 1</b><span>kliknięć do rezerwacji wizyty</span></li>
+                    <li><b>120+</b><span>cen na jednej stronie</span></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="moduly" class="pr-sec" style="padding-top: 60px">
+        <span class="pr-pool" aria-hidden="true" style="left: -4%; top: 22%; width: 760px; height: 620px"></span>
+        <span class="pr-pool" aria-hidden="true" style="right: -6%; top: 16%; width: 620px; height: 620px"></span>
+        <div class="wrap">
+          <div class="pr-offhead">
+            <h2 class="disp pr-h2">Moduły, których potrzebuje strona kliniki.</h2>
+            <p class="pr-lead" style="font-size: 17px">
+              Wszystko, czego pacjent szuka przed pierwszą wizytą, w jednym miejscu i najwyżej 2 kliknięcia od rezerwacji.
+            </p>
+          </div>
+          <ul class="lp-cards lp-cards3" style="margin-top: 0">
+            <li class="glass lp-card">
+              <span class="pr-dur">Zabiegi</span>
+              <h3 class="pr-t">Usługi pogrupowane tak, jak pytają pacjenci</h3>
+              <p class="pr-d">Obszary zabiegowe, problemy i efekty, a przy każdym zabiegu przebieg, przygotowanie, opieka po nim i najczęstsze pytania.</p>
+            </li>
+            <li class="glass lp-card">
+              <span class="pr-dur">Cennik</span>
+              <h3 class="pr-t">Interaktywny cennik</h3>
+              <p class="pr-d">Wszystkie zabiegi i ceny na jednej, przeszukiwalnej stronie, z rezerwacją przy każdej pozycji.</p>
+            </li>
+            <li class="glass lp-card">
+              <span class="pr-dur">Zespół</span>
+              <h3 class="pr-t">Profile specjalistów</h3>
+              <p class="pr-d">Doświadczenie, specjalizacje i przycisk umówienia wizyty u konkretnego lekarza.</p>
+            </li>
+            <li class="glass lp-card">
+              <span class="pr-dur">Rezerwacje</span>
+              <h3 class="pr-t">„Umów wizytę” na każdym ekranie</h3>
+              <p class="pr-d">Połączone z Twoim systemem rezerwacji, np. Booksy lub ZnanyLekarz, albo z prostym formularzem.</p>
+            </li>
+            <li class="glass lp-card">
+              <span class="pr-dur">Lokalizacje</span>
+              <h3 class="pr-t">Kilka adresów z mapą i godzinami</h3>
+              <p class="pr-d">Jasne informacje, gdzie odbywa się konsultacja, a gdzie zabieg.</p>
+            </li>
+            <li class="glass lp-card">
+              <span class="pr-dur">Podstawy</span>
+              <h3 class="pr-t">Szybkość, telefon, SEO i statystyki</h3>
+              <p class="pr-d">Strona ładuje się w mniej niż 1,5 sekundy, działa na każdym telefonie i mierzy każdą rezerwację.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="proces" class="pr-sec" style="padding-top: 60px">
+        <div class="wrap">
+          <h2 class="disp pr-h2" style="max-width: 14em">Od rozmowy do nowej strony w trzech krokach.</h2>
+          <ol class="pr-steps">
+            <li>
+              <span class="pr-n" aria-hidden="true">1</span>
+              <h3 class="pr-t" style="font-size: 22px">Rozmowa i brief</h3>
+              <span class="pr-dur">20 minut</span>
+              <p class="pr-d" style="font-size: 16px">Poznaję Twoją klinikę, zabiegi, pacjentów i system rezerwacji. Pokazuję 3 największe problemy obecnej strony.</p>
+            </li>
+            <li>
+              <span class="pr-n" aria-hidden="true">2</span>
+              <h3 class="pr-t" style="font-size: 22px">Projekt do akceptacji</h3>
+              <span class="pr-dur">1–2 tygodnie</span>
+              <p class="pr-d" style="font-size: 16px">Projekt strony głównej i podstron. Teksty o zabiegach redaguję, a merytorykę medyczną zatwierdzasz Ty lub lekarz.</p>
+            </li>
+            <li>
+              <span class="pr-n" aria-hidden="true">3</span>
+              <h3 class="pr-t" style="font-size: 22px">Wdrożenie i start</h3>
+              <span class="pr-dur">30 dni opieki</span>
+              <p class="pr-d" style="font-size: 16px">Publikuję stronę, podłączam rezerwacje i statystyki. Przez 30 dni po starcie poprawiam wszystko, co trzeba.</p>
+            </li>
+          </ol>
+
+          <figure class="pr-quote">
+            <blockquote>
+              „To nie była tylko nowa strona. Zmieniło się to, jak pacjenci nas znajdują. Zapytań jest więcej, a te, które
+              dostajemy, są naprawdę warte naszego czasu.”
+            </blockquote>
+            <figcaption><span class="pr-dot" style="margin-top: 0"></span><span><b class="pr-ink">Właścicielka</b>, klinika medyczna</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="about" class="pr-sec" style="padding-top: 60px">
+        <div class="wrap pr-about">
+          <div class="pr-portrait pr-ring">
+            <img src="/krzysztof-dabrowski.webp" width="660" height="878" loading="lazy" decoding="async" alt="Krzysztof Dąbrowski, uśmiechnięty, w białej koszuli, na zewnątrz." />
+            <span class="glass pr-plabel">Krzysztof Dąbrowski · Założyciel</span>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 22px">
+            <h2 class="disp pr-h2" style="font-size: clamp(38px, 4.8vw, 68px)">Cześć, jestem Krzysztof.</h2>
+            <p class="pr-lead pr-lead-hi">
+              Jestem projektantem i programistą. Od 2019 roku pomagam klinikom, gabinetom i firmom usługowym zdobywać
+              więcej pacjentów dzięki stronie i social mediom. Współpracowałem z ponad 30 firmami.
+            </p>
+            <p class="pr-lead">Pracujesz bezpośrednio ze mną, od pierwszej rozmowy po każdą aktualizację. Strona i treści należą do Ciebie.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="pr-sec" style="padding-top: 40px">
+        <div class="wrap pr-qa">
+          <aside id="review" class="glass pr-review">
+            <div style="display: flex; align-items: center; gap: 14px">
+              <span class="pr-play pr-ring" aria-hidden="true"><svg class="ic fill" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"></path></svg></span>
+              <span class="pr-vtime">Krótkie nagranie, około 5 minut</span>
+            </div>
+            <h2 class="disp" style="margin: 0; font-size: clamp(22px, 2vw, 28px); line-height: 1.12">Bezpłatna analiza wideo strony Twojej kliniki.</h2>
+            <p class="pr-d" style="font-size: 16px">
+              Wyślij adres strony. W ciągu 3 dni roboczych dostaniesz krótkie nagranie z 3 najważniejszymi poprawkami,
+              które przyniosą Ci więcej rezerwacji. Bez rozmowy i bez presji zakupu.
+            </p>
+            <form class="pr-form" action="https://submit-form.com/nF9PeLkU9" method="POST" data-review-form="clinic-websites-pl">
+              <input type="hidden" name="form" value="video_review" />
+              <div class="pr-field">
+                <label for="pr-site">Adres strony kliniki</label>
+                <input
+                  id="pr-site"
+                  class="pr-input"
+                  type="text"
+                  name="site_url"
+                  inputmode="url"
+                  autocomplete="url"
+                  autocapitalize="off"
+                  spellcheck="false"
+                  placeholder="twojaklinika.pl"
+                  required
+                />
+              </div>
+              <div class="pr-field">
+                <label for="pr-email">Twój adres e-mail</label>
+                <input id="pr-email" class="pr-input" type="email" name="email" autocomplete="email" placeholder="ty@twojaklinika.pl" required />
+              </div>
+              <button type="submit" class="btn btn-ink" style="width: 100%">Wyślij mi bezpłatną analizę</button>
+              <p class="pr-status" role="status" aria-live="polite" data-form-status></p>
+            </form>
+          </aside>
+          <div class="pr-faq">
+            <h2 class="disp pr-h2" style="font-size: clamp(30px, 3.3vw, 48px); margin-bottom: 16px">Najczęstsze pytania</h2>
+            <details open>
+              <summary>Czy połączysz stronę z moim systemem rezerwacji?<span class="pr-pm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span></summary>
+              <p>Tak. Najczęściej osadzam rezerwację z systemu, z którego już korzystasz, albo dodaję przycisk prowadzący prosto do niej. Jeśli nie masz systemu, przygotuję prosty formularz zapisu.</p>
+            </details>
+            <details>
+              <summary>Czy pomożesz z tekstami o zabiegach?<span class="pr-pm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span></summary>
+              <p>Tak. Redaguję Twoje opisy albo piszę je na podstawie Twoich materiałów. Merytoryczną treść medyczną zawsze zatwierdzasz Ty lub lekarz.</p>
+            </details>
+            <details>
+              <summary>Ile trwa przygotowanie strony?<span class="pr-pm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span></summary>
+              <p>Strona kliniki lub gabinetu jest gotowa zwykle w 1–2 tygodnie od briefu. Większe serwisy z wieloma lokalizacjami trwają 4–6 tygodni.</p>
+            </details>
+            <details>
+              <summary>Czy możesz poprawić moją obecną stronę zamiast budować nową?<span class="pr-pm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span></summary>
+              <p>Tak. Jeśli pełna przebudowa nie jest potrzebna, zaczynam od szybkich zmian: szybkości, cennika i ścieżki rezerwacji.</p>
+            </details>
+            <details>
+              <summary>Czy strona będzie moja?<span class="pr-pm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span></summary>
+              <p>Tak. Strona i treści należą do Ciebie, a majątkowe prawa autorskie do projektu przechodzą na Ciebie po opłaceniu.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="book" class="pr-final">
+        <span class="pr-orb pr-ring" aria-hidden="true"></span>
+        <span class="pr-orbc" aria-hidden="true"></span>
+        <div class="wrap" style="position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 26px">
+          <h2 class="disp pr-h2" style="max-width: 13em">Gotowy na stronę, która wypełnia grafik?</h2>
+          <p class="pr-lead" style="text-align: center; color: #c3c9d6; max-width: 32em">
+            Umów bezpłatny, 20-minutowy przegląd. Wyjdziesz z 3 najważniejszymi poprawkami dla strony kliniki, niezależnie
+            od tego, czy zaczniemy współpracę.
+          </p>
+          <a href="#book" class="btn btn-pearl" style="min-height: 58px; padding: 0 34px; font-size: 16px" data-booking-cta="final">Umów bezpłatny przegląd</a>
+          <a href="#review" class="pr-link" style="color: #f7f8fa; text-decoration-color: rgba(247, 248, 250, 0.4)" data-review-cta="final"
+            >Wolisz nie rozmawiać? Odbierz bezpłatną analizę wideo.</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="pr-footer">
+      <div class="wrap pr-ftop">
+        <a href="/pl/" class="pr-logo" style="font-size: 15px">subsecond</a>
+        <nav aria-label="Stopka">
+          <a href="/pl/">Strona główna</a>
+          <a href="/pl/social-media/">Social media</a>
+          <a href="/pl/strony-dla-klinik/">Strony dla klinik</a>
+          <a href="/" hreflang="en" lang="en">English</a>
+          <a href="mailto:hello@subsecond.app">hello@subsecond.app</a>
+        </nav>
+        <span>© <span id="footer-year">2026</span> Subsecond</span>
+      </div>
+      <span class="pr-giant" aria-hidden="true">subsecond</span>
+    </footer>
+
+    <div class="calendly-modal-overlay" id="calendlyModal" role="dialog" aria-modal="true" aria-label="Umów bezpłatny przegląd">
+      <button type="button" class="calendly-modal-close" id="calendly-modal-close" aria-label="Zamknij kalendarz">&times;</button>
+      <div class="calendly-modal">
+        <div class="calendly-inline-widget" id="calendly-inline-widget" data-calendly-embed="modal" data-calendly-lazy="manual" data-auto-load="false"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/site.ts"></script>
+  </body>
+</html>

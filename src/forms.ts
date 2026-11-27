@@ -1,6 +1,7 @@
 import { getAttribution } from './attribution';
 import { BOTPOISON_FIELD, getBotpoisonSolution, prepareBotpoison } from './botpoison';
 import { trackEvent } from './tracking';
+import { t } from './i18n';
 
 /**
  * Normalise what people actually type into a "website address" field —
@@ -21,19 +22,29 @@ export function normalizeSiteUrl(raw: string): string | null {
   }
 }
 
-const MESSAGES = {
-  badUrl: 'Enter your website address, e.g. yourclinic.com',
-  sending: 'Sending…',
-  sent: 'Thanks! Your video review is on its way. Expect it in your inbox within 3 business days.',
-  error: 'That didn’t go through. Try again, or email hello@subsecond.app.',
-} as const;
+const MESSAGES_BY_LANG = {
+  en: {
+    badUrl: 'Enter your website address, e.g. yourclinic.com',
+    sending: 'Sending…',
+    sent: 'Thanks! Your video review is on its way. Expect it in your inbox within 3 business days.',
+    error: 'That didn’t go through. Try again, or email hello@subsecond.app.',
+  },
+  pl: {
+    badUrl: 'Wpisz adres swojej strony, np. twojaklinika.pl',
+    sending: 'Wysyłam…',
+    sent: 'Dziękuję! Nagranie z analizą jest w drodze. Trafi na Twoją skrzynkę w ciągu 3 dni roboczych.',
+    error: 'Nie udało się wysłać. Spróbuj ponownie albo napisz na hello@subsecond.app.',
+  },
+};
+
+const messages = () => t(MESSAGES_BY_LANG);
 
 type FormState = 'idle' | 'sending' | 'sent' | 'error';
 
 function setState(form: HTMLFormElement, state: FormState): void {
   form.dataset.state = state;
   const status = form.querySelector<HTMLElement>('[data-form-status]');
-  if (status) status.textContent = state === 'idle' ? '' : MESSAGES[state];
+  if (status) status.textContent = state === 'idle' ? '' : messages()[state];
   const button = form.querySelector<HTMLButtonElement>('button[type="submit"]');
   if (button) button.disabled = state === 'sending';
 }
@@ -57,7 +68,7 @@ export function initReviewForms(root: ParentNode = document): void {
 
       const siteUrl = site ? normalizeSiteUrl(site.value) : null;
       if (site && !siteUrl) {
-        site.setCustomValidity(MESSAGES.badUrl);
+        site.setCustomValidity(messages().badUrl);
         site.reportValidity();
         return;
       }

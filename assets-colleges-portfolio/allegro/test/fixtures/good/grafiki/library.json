@@ -1,0 +1,8 @@
+{
+  "thumb-strona": { "file": "out/thumb-strona.jpg", "alt": "Miniatura: strona wizytówka", "thumbSafe": true, "ai": false, "kind": "thumb" },
+  "thumb-social": { "file": "out/thumb-social.jpg", "alt": "Miniatura: prowadzenie social media", "thumbSafe": true, "ai": false, "kind": "thumb" },
+  "thumb-audyt": { "file": "out/thumb-audyt.jpg", "alt": "Miniatura: audyt szybkości", "thumbSafe": true, "ai": false, "kind": "thumb" },
+  "portfolio-1": { "file": "out/portfolio-1.jpg", "alt": "Projekt strony – widok desktop", "thumbSafe": false, "ai": false, "kind": "portfolio" },
+  "proces-1": { "file": "out/proces-1.jpg", "alt": "Etapy współpracy", "thumbSafe": false, "ai": true, "kind": "process" },
+  "social-1": { "file": "out/social-1.png", "alt": "Przykładowy post", "thumbSafe": false, "ai": false, "kind": "social" }
+}

@@ -3,6 +3,8 @@
  * this only tells visitors so, and remembers that they've seen it.
  */
 
+import { t } from './i18n';
+
 export const NOTICE_KEY = 'subsecond-notice-ok';
 
 function dismissed(): boolean {
@@ -20,9 +22,9 @@ export function initNotice(): void {
   notice.className = 'cookie-notice';
   notice.id = 'cookie-notice';
   notice.setAttribute('role', 'region');
-  notice.setAttribute('aria-label', 'Cookie notice');
+  notice.setAttribute('aria-label', t({ en: 'Cookie notice', pl: 'Informacja o cookies' }));
   notice.innerHTML = `
-    <p class="cookie-notice__text">We use cookies for analytics and ad measurement.</p>
+    <p class="cookie-notice__text">${t({ en: 'We use cookies for analytics and ad measurement.', pl: 'Używamy plików cookie do statystyk i pomiaru reklam.' })}</p>
     <button type="button" class="cookie-notice__btn" data-cursor>OK</button>
   `;
 

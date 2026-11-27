@@ -1,0 +1,1705 @@
+{
+ "sources": {
+  "artisan": "artisan.png",
+  "btk": "bringthekid.png",
+  "kropla": "kroplaciszy.png",
+  "ami01": "Portfolio – eksport/AMI Interior/AMI Interior — redesign/01 A — Editorial Light.jpg",
+  "ami02": "Portfolio – eksport/AMI Interior/AMI Interior — redesign/02 B — Dark Cinematic.jpg",
+  "ami03": "Portfolio – eksport/AMI Interior/AMI Interior — redesign/03 C — Soft Arches.jpg",
+  "ami04": "Portfolio – eksport/AMI Interior/AMI Interior — redesign/04 IG 01 — Manifest.jpg",
+  "ami05": "Portfolio – eksport/AMI Interior/AMI Interior — redesign/05 IG 02 — O mnie.jpg",
+  "ami06": "Portfolio – eksport/AMI Interior/AMI Interior — redesign/06 IG 03 — Oferta.jpg",
+  "ami07": "Portfolio – eksport/AMI Interior/AMI Interior — redesign/07 IG 04 — Opinia klienta.jpg",
+  "ami08": "Portfolio – eksport/AMI Interior/AMI Interior — redesign/08 IG 05 — Porada- światło.jpg",
+  "ami09": "Portfolio – eksport/AMI Interior/AMI Interior — redesign/09 IG 06 — Porada- 60-30-10.jpg",
+  "ami10": "Portfolio – eksport/AMI Interior/AMI Interior — redesign/10 IG 07 — Porada- zasłony.jpg",
+  "ami11": "Portfolio – eksport/AMI Interior/AMI Interior — redesign/11 IG 08 — Porada- odległości.jpg",
+  "ami12": "Portfolio – eksport/AMI Interior/AMI Interior — redesign/12 Oferta personalizowana — LP.jpg",
+  "ac01": "Portfolio – eksport/Artisan Clinic/Social Media/01 - Marka — post 4-5.jpg",
+  "ac02": "Portfolio – eksport/Artisan Clinic/Social Media/02 - Zabieg — post 4-5.jpg",
+  "ac03": "Portfolio – eksport/Artisan Clinic/Social Media/03 - Przebieg leczenia — karuzela 4-5.jpg",
+  "ac04": "Portfolio – eksport/Artisan Clinic/Social Media/04 - Poznaj lekarza — post 4-5.jpg",
+  "ac05": "Portfolio – eksport/Artisan Clinic/Social Media/05 - Cytat — post 1-1.jpg",
+  "ac06": "Portfolio – eksport/Artisan Clinic/Social Media/06 - Mit czy fakt — post 4-5.jpg",
+  "ac07": "Portfolio – eksport/Artisan Clinic/Social Media/07 - Pytania pacjentów — story 9-16.jpg",
+  "ac08": "Portfolio – eksport/Artisan Clinic/Social Media/08 - Poradnik — okładka karuzeli 4-5.jpg",
+  "ac09": "Portfolio – eksport/Artisan Clinic/Social Media/09 - Umów konsultację — story 9-16.jpg",
+  "ac10": "Portfolio – eksport/Artisan Clinic/Social Media/10 - Dwa adresy — post 1-1.jpg",
+  "btk01": "Portfolio – eksport/Bring the Kid/Szablony Instagram/01 - Manifest marki.jpg",
+  "btk02": "Portfolio – eksport/Bring the Kid/Szablony Instagram/02 - Zajęcia w centrum uwagi.jpg",
+  "btk03": "Portfolio – eksport/Bring the Kid/Szablony Instagram/03 - Grafik tygodnia.jpg",
+  "btk04": "Portfolio – eksport/Bring the Kid/Szablony Instagram/04 - Cennik i pakiety.jpg",
+  "btk05": "Portfolio – eksport/Bring the Kid/Szablony Instagram/05 - Poznaj prowadzącą.jpg",
+  "btk06": "Portfolio – eksport/Bring the Kid/Szablony Instagram/06 - Pytanie rodziców (FAQ).jpg",
+  "btk07": "Portfolio – eksport/Bring the Kid/Szablony Instagram/07 - Cytat założycielki.jpg",
+  "btk08": "Portfolio – eksport/Bring the Kid/Szablony Instagram/08 - Dlaczego warto.jpg",
+  "btk09": "Portfolio – eksport/Bring the Kid/Szablony Instagram/09 - Zapowiedź zajęć (wersja ciemna).jpg",
+  "btk10": "Portfolio – eksport/Bring the Kid/Szablony Instagram/10 - Zapisy online.jpg",
+  "pi01": "Portfolio – eksport/Perfekt Invest/Perfekt Invest — redesign/01 - IG 4-5 - Ogłoszenie.jpg",
+  "pi01b": "Portfolio – eksport/Perfekt Invest/Perfekt Invest — redesign/01 A - Jasny edytorial.jpg",
+  "pi02": "Portfolio – eksport/Perfekt Invest/Perfekt Invest — redesign/02 - IG 1-1 - Dom z garażem.jpg",
+  "pi03": "Portfolio – eksport/Perfekt Invest/Perfekt Invest — redesign/03 - IG 1-1 - Dom bez garażu.jpg",
+  "pi04": "Portfolio – eksport/Perfekt Invest/Perfekt Invest — redesign/04 - IG 4-5 - Porównanie.jpg",
+  "pi05": "Portfolio – eksport/Perfekt Invest/Perfekt Invest — redesign/05 - IG 4-5 - W liczbach.jpg",
+  "pi06": "Portfolio – eksport/Perfekt Invest/Perfekt Invest — redesign/06 - IG Story - Umów spotkanie.jpg",
+  "pi07": "Portfolio – eksport/Perfekt Invest/Perfekt Invest — redesign/07 - IG 4-5 - Układ domu.jpg",
+  "pi08": "Portfolio – eksport/Perfekt Invest/Perfekt Invest — redesign/08 - LinkedIn - O firmie.jpg",
+  "pi09": "Portfolio – eksport/Perfekt Invest/Perfekt Invest — redesign/09 - LinkedIn 1-1 - Realizacje.jpg",
+  "pi10": "Portfolio – eksport/Perfekt Invest/Perfekt Invest — redesign/10 - LinkedIn - Od gruntu po klucze.jpg",
+  "pi11": "Portfolio – eksport/Perfekt Invest/Perfekt Invest — redesign/11 - IG 4-5 - Skąd nazwa Łomianki.jpg",
+  "pi12": "Portfolio – eksport/Perfekt Invest/Perfekt Invest — redesign/12 - IG 4-5 - Kampinos za miedzą.jpg",
+  "pi13": "Portfolio – eksport/Perfekt Invest/Perfekt Invest — redesign/13 - IG 4-5 - Dom z dwoma lokalami.jpg",
+  "pi14": "Portfolio – eksport/Perfekt Invest/Perfekt Invest — redesign/14 - IG 4-5 - Kalendarium Łomianek.jpg",
+  "pi16": "Portfolio – eksport/Perfekt Invest/Perfekt Invest — redesign/16 Profil - widok desktop.jpg",
+  "pi17": "Portfolio – eksport/Perfekt Invest/Perfekt Invest — redesign/17 Profil - widok telefonu.jpg",
+  "sf01": "Portfolio – eksport/Salus Feminis/Szablony social media/01 - Zapowiedź szkolenia - 4-5.jpg",
+  "sf02": "Portfolio – eksport/Salus Feminis/Szablony social media/02 - Słowo lekarki - 1-1.jpg",
+  "sf03": "Portfolio – eksport/Salus Feminis/Szablony social media/03 - Przypominajka - Story 9-16.jpg",
+  "sf04": "Portfolio – eksport/Salus Feminis/Szablony social media/04 - Mit czy fakt - 4-5.jpg",
+  "sf05": "Portfolio – eksport/Salus Feminis/Szablony social media/05 - Okładka karuzeli - 1-1.jpg",
+  "sf06": "Portfolio – eksport/Salus Feminis/Szablony social media/06 - Webinar - 16-9 LinkedIn.jpg",
+  "sf07": "Portfolio – eksport/Salus Feminis/Szablony social media/07 - Post z linkiem - 1.91-1.jpg",
+  "sf08": "Portfolio – eksport/Salus Feminis/Szablony social media/08 - Moduł programu - 4-5.jpg",
+  "sf09": "Portfolio – eksport/Salus Feminis/Szablony social media/09 - Pytanie tygodnia - Story 9-16.jpg",
+  "sf10": "Portfolio – eksport/Salus Feminis/Szablony social media/10 - Trzy filary - 1-1.jpg",
+  "sf-cytat-z-motylem": "Portfolio – eksport/Salus Feminis/Cytat z motylem/Cytat z motylem.jpg",
+  "sf-lista-badan": "Portfolio – eksport/Salus Feminis/Lista badań/Lista badań.jpg",
+  "sf-porozmawiajmy": "Portfolio – eksport/Salus Feminis/Porozmawiajmy/Porozmawiajmy.jpg",
+  "sf-program-w-liczbach": "Portfolio – eksport/Salus Feminis/Program w liczbach/Program w liczbach.jpg",
+  "sf-szkolenie-dla-firm": "Portfolio – eksport/Salus Feminis/Szkolenie dla firm/Szkolenie dla firm.jpg",
+  "sf-zanim-cos-zaboli": "Portfolio – eksport/Salus Feminis/Zanim coś zaboli/Zanim coś zaboli.jpg",
+  "giosan": "Portfolio – eksport/Giosan/Giosan – nowa strona główna/02 Wersja 2 – Solar Noir.jpg"
+ },
+ "crops": [
+  {
+   "id": "artisan-hero",
+   "src": "artisan",
+   "rect": [
+    0,
+    75,
+    2758,
+    1585
+   ],
+   "width": 2400
+  },
+  {
+   "id": "perfekt-hero",
+   "src": "pi01b",
+   "rect": [
+    0,
+    82,
+    2880,
+    1718
+   ],
+   "width": 2400
+  },
+  {
+   "id": "kropla-hero",
+   "src": "kropla",
+   "rect": [
+    0,
+    0,
+    2758,
+    1740
+   ],
+   "width": 2400,
+   "patches": [
+    {
+     "rect": [
+      420,
+      466,
+      610,
+      88
+     ],
+     "from": [
+      420,
+      552
+     ],
+     "feather": 16,
+     "why": "adres ulicy w hero"
+    }
+   ]
+  },
+  {
+   "id": "btk-hero",
+   "src": "btk",
+   "rect": [
+    0,
+    0,
+    2758,
+    1740
+   ],
+   "width": 2400
+  },
+  {
+   "id": "giosan-hero",
+   "src": "giosan",
+   "rect": [
+    0,
+    0,
+    2880,
+    1450
+   ],
+   "width": 2400
+  },
+  {
+   "id": "ami01-hero",
+   "src": "ami01",
+   "rect": [
+    0,
+    0,
+    2880,
+    1800
+   ],
+   "width": 2400,
+   "masks": [
+    {
+     "rect": [
+      2330,
+      36,
+      345,
+      118
+     ],
+     "fill": "auto",
+     "why": "telefon w nawigacji"
+    }
+   ]
+  },
+  {
+   "id": "ami02-hero",
+   "src": "ami02",
+   "rect": [
+    0,
+    0,
+    2880,
+    1800
+   ],
+   "width": 2400
+  },
+  {
+   "id": "ami12-hero",
+   "src": "ami12",
+   "rect": [
+    0,
+    0,
+    2880,
+    1760
+   ],
+   "width": 2400
+  },
+  {
+   "id": "ami01-long",
+   "src": "ami01",
+   "rect": [
+    0,
+    0,
+    2880,
+    7800
+   ],
+   "width": 1400,
+   "masks": [
+    {
+     "rect": [
+      2330,
+      36,
+      345,
+      118
+     ],
+     "fill": "auto",
+     "why": "telefon w nawigacji"
+    }
+   ]
+  },
+  {
+   "id": "ami02-long",
+   "src": "ami02",
+   "rect": [
+    0,
+    0,
+    2880,
+    7800
+   ],
+   "width": 1400
+  },
+  {
+   "id": "ami03-arches",
+   "src": "ami03",
+   "rect": [
+    0,
+    6750,
+    2880,
+    4700
+   ],
+   "width": 1400
+  },
+  {
+   "id": "ami12-long",
+   "src": "ami12",
+   "rect": [
+    0,
+    0,
+    2880,
+    5250
+   ],
+   "width": 1400,
+   "texts": [
+    {
+     "box": [
+      2128,
+      3880,
+      280,
+      60
+     ],
+     "xy": [
+      2134,
+      3887
+     ],
+     "text": "— marzec 2027.",
+     "size": 36,
+     "color": "#57524b",
+     "font": "InstrumentSans",
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "id": "artisan-page",
+   "src": "artisan",
+   "rect": [
+    0,
+    75,
+    2758,
+    11725
+   ],
+   "width": 720
+  },
+  {
+   "id": "perfekt-page",
+   "src": "pi01b",
+   "rect": [
+    0,
+    82,
+    2880,
+    14568
+   ],
+   "width": 720
+  },
+  {
+   "id": "kropla-page",
+   "src": "kropla",
+   "rect": [
+    0,
+    0,
+    2758,
+    20200
+   ],
+   "width": 720,
+   "patches": [
+    {
+     "rect": [
+      420,
+      466,
+      610,
+      88
+     ],
+     "from": [
+      420,
+      552
+     ],
+     "feather": 16,
+     "why": "adres ulicy w hero"
+    }
+   ]
+  },
+  {
+   "id": "ami01-page",
+   "src": "ami01",
+   "rect": [
+    0,
+    0,
+    2880,
+    12100
+   ],
+   "width": 720,
+   "masks": [
+    {
+     "rect": [
+      2330,
+      36,
+      345,
+      118
+     ],
+     "fill": "auto",
+     "why": "telefon w nawigacji"
+    }
+   ]
+  },
+  {
+   "id": "btk-page",
+   "src": "btk",
+   "rect": [
+    0,
+    0,
+    2758,
+    15500
+   ],
+   "width": 720
+  },
+  {
+   "id": "ami12-page",
+   "src": "ami12",
+   "rect": [
+    0,
+    0,
+    2880,
+    11450
+   ],
+   "width": 720,
+   "masks": [
+    {
+     "rect": [
+      284,
+      5338,
+      310,
+      92
+     ],
+     "fill": "auto",
+     "why": "[kwota]"
+    },
+    {
+     "rect": [
+      1100,
+      5340,
+      310,
+      92
+     ],
+     "fill": "auto",
+     "why": "[kwota]"
+    },
+    {
+     "rect": [
+      1917,
+      5410,
+      310,
+      98
+     ],
+     "fill": "auto",
+     "why": "[kwota]"
+    },
+    {
+     "rect": [
+      880,
+      6255,
+      205,
+      60
+     ],
+     "fill": "auto",
+     "why": "[kwota] w podsumowaniu"
+    },
+    {
+     "rect": [
+      268,
+      7575,
+      350,
+      85
+     ],
+     "fill": "auto",
+     "why": "[liczba] tygodni"
+    }
+   ],
+   "texts": [
+    {
+     "box": [
+      2128,
+      3880,
+      280,
+      60
+     ],
+     "xy": [
+      2134,
+      3887
+     ],
+     "text": "— marzec 2027.",
+     "size": 36,
+     "color": "#57524b",
+     "font": "InstrumentSans",
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "id": "giosan-cards",
+   "src": "giosan",
+   "rect": [
+    0,
+    3550,
+    2880,
+    2950
+   ],
+   "width": 1600
+  },
+  {
+   "id": "giosan-steps",
+   "src": "giosan",
+   "rect": [
+    0,
+    8180,
+    2880,
+    1100
+   ],
+   "width": 1600
+  },
+  {
+   "id": "giosan-academy",
+   "src": "giosan",
+   "rect": [
+    0,
+    13230,
+    2880,
+    1180
+   ],
+   "width": 1600
+  },
+  {
+   "id": "artisan-pricing",
+   "src": "artisan",
+   "rect": [
+    0,
+    4800,
+    2758,
+    3060
+   ],
+   "width": 1600
+  },
+  {
+   "id": "kropla-apartments",
+   "src": "kropla",
+   "rect": [
+    0,
+    6000,
+    2758,
+    3100
+   ],
+   "width": 1600
+  },
+  {
+   "id": "kropla-booking",
+   "src": "kropla",
+   "rect": [
+    0,
+    18080,
+    2758,
+    2160
+   ],
+   "width": 1600
+  },
+  {
+   "id": "perfekt-houses",
+   "src": "pi01b",
+   "rect": [
+    0,
+    5560,
+    2880,
+    2160
+   ],
+   "width": 1600
+  },
+  {
+   "id": "btk-pricing",
+   "src": "btk",
+   "rect": [
+    0,
+    7250,
+    2758,
+    2900
+   ],
+   "width": 1600
+  },
+  {
+   "id": "ami03-levels",
+   "src": "ami03",
+   "rect": [
+    0,
+    3480,
+    2880,
+    2980
+   ],
+   "width": 1600
+  },
+  {
+   "id": "ami01-scope",
+   "src": "ami01",
+   "rect": [
+    0,
+    4700,
+    2880,
+    1800
+   ],
+   "width": 1600
+  },
+  {
+   "id": "ac01",
+   "src": "ac01",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      1398,
+      198,
+      600,
+      62
+     ],
+     "fill": "auto",
+     "why": "@handle"
+    }
+   ]
+  },
+  {
+   "id": "ac02",
+   "src": "ac02",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080
+  },
+  {
+   "id": "ac04",
+   "src": "ac04",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080
+  },
+  {
+   "id": "ac05",
+   "src": "ac05",
+   "rect": [
+    0,
+    0,
+    2160,
+    2160
+   ],
+   "width": 1080
+  },
+  {
+   "id": "ac06",
+   "src": "ac06",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080
+  },
+  {
+   "id": "ac07",
+   "src": "ac07",
+   "rect": [
+    0,
+    0,
+    2160,
+    3840
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      1338,
+      3243,
+      670,
+      75
+     ],
+     "fill": "auto",
+     "why": "@handle"
+    }
+   ]
+  },
+  {
+   "id": "ac08",
+   "src": "ac08",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080
+  },
+  {
+   "id": "ac09",
+   "src": "ac09",
+   "rect": [
+    0,
+    0,
+    2160,
+    3840
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      146,
+      2528,
+      1155,
+      92
+     ],
+     "fill": "auto",
+     "why": "adres"
+    },
+    {
+     "rect": [
+      1496,
+      3152,
+      516,
+      92
+     ],
+     "fill": "auto",
+     "why": "telefon"
+    }
+   ]
+  },
+  {
+   "id": "ami04",
+   "src": "ami04",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      132,
+      2498,
+      305,
+      72
+     ],
+     "fill": "auto",
+     "why": "@handle"
+    },
+    {
+     "rect": [
+      1738,
+      2498,
+      295,
+      72
+     ],
+     "fill": "auto",
+     "why": "domena"
+    }
+   ]
+  },
+  {
+   "id": "ami05",
+   "src": "ami05",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      132,
+      2498,
+      305,
+      72
+     ],
+     "fill": "auto",
+     "why": "@handle"
+    },
+    {
+     "rect": [
+      1738,
+      2498,
+      295,
+      72
+     ],
+     "fill": "auto",
+     "why": "domena"
+    }
+   ]
+  },
+  {
+   "id": "ami07",
+   "src": "ami07",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      132,
+      2498,
+      305,
+      72
+     ],
+     "fill": "auto",
+     "why": "@handle"
+    },
+    {
+     "rect": [
+      1738,
+      2498,
+      295,
+      72
+     ],
+     "fill": "auto",
+     "why": "domena"
+    }
+   ]
+  },
+  {
+   "id": "ami06",
+   "src": "ami06",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      128,
+      2488,
+      315,
+      84
+     ],
+     "fill": "auto",
+     "why": "@handle"
+    },
+    {
+     "rect": [
+      1676,
+      2483,
+      360,
+      84
+     ],
+     "fill": "auto",
+     "why": "telefon"
+    }
+   ]
+  },
+  {
+   "id": "ami08",
+   "src": "ami08",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      132,
+      2496,
+      305,
+      72
+     ],
+     "fill": "auto",
+     "why": "@handle"
+    }
+   ]
+  },
+  {
+   "id": "ami09",
+   "src": "ami09",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      132,
+      2496,
+      305,
+      72
+     ],
+     "fill": "auto",
+     "why": "@handle"
+    }
+   ]
+  },
+  {
+   "id": "ami10",
+   "src": "ami10",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      132,
+      2496,
+      305,
+      72
+     ],
+     "fill": "auto",
+     "why": "@handle"
+    }
+   ]
+  },
+  {
+   "id": "ami11",
+   "src": "ami11",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      132,
+      2496,
+      305,
+      72
+     ],
+     "fill": "auto",
+     "why": "@handle"
+    }
+   ]
+  },
+  {
+   "id": "btk01",
+   "src": "btk01",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [],
+   "patches": [
+    {
+     "rect": [
+      454,
+      2449,
+      1248,
+      108
+     ],
+     "from": [
+      454,
+      2564
+     ],
+     "feather": 14,
+     "why": "handle + adres"
+    }
+   ]
+  },
+  {
+   "id": "btk04",
+   "src": "btk04",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080
+  },
+  {
+   "id": "btk05",
+   "src": "btk05",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [],
+   "patches": [
+    {
+     "rect": [
+      154,
+      2442,
+      393,
+      106
+     ],
+     "from": [
+      154,
+      2557
+     ],
+     "feather": 14,
+     "why": "@handle"
+    },
+    {
+     "rect": [
+      1549,
+      2442,
+      456,
+      108
+     ],
+     "from": [
+      1549,
+      2557
+     ],
+     "feather": 14,
+     "why": "domena"
+    }
+   ]
+  },
+  {
+   "id": "btk06",
+   "src": "btk06",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [],
+   "patches": [
+    {
+     "rect": [
+      544,
+      2438,
+      836,
+      104
+     ],
+     "from": [
+      544,
+      2553
+     ],
+     "feather": 14,
+     "why": "handle + domena"
+    }
+   ]
+  },
+  {
+   "id": "btk07",
+   "src": "btk07",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080
+  },
+  {
+   "id": "btk08",
+   "src": "btk08",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [],
+   "patches": [
+    {
+     "rect": [
+      884,
+      2446,
+      390,
+      106
+     ],
+     "from": [
+      884,
+      2561
+     ],
+     "feather": 14,
+     "why": "@handle"
+    }
+   ]
+  },
+  {
+   "id": "btk10",
+   "src": "btk10",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [],
+   "patches": [
+    {
+     "rect": [
+      474,
+      2449,
+      1203,
+      108
+     ],
+     "from": [
+      474,
+      2564
+     ],
+     "feather": 14,
+     "why": "adres + handle"
+    }
+   ]
+  },
+  {
+   "id": "pi01",
+   "src": "pi01",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      1622,
+      2515,
+      425,
+      78
+     ],
+     "fill": "auto",
+     "why": "domena"
+    }
+   ]
+  },
+  {
+   "id": "pi02",
+   "src": "pi02",
+   "rect": [
+    0,
+    0,
+    2160,
+    2160
+   ],
+   "width": 1080
+  },
+  {
+   "id": "pi03",
+   "src": "pi03",
+   "rect": [
+    0,
+    0,
+    2160,
+    2160
+   ],
+   "width": 1080
+  },
+  {
+   "id": "pi04",
+   "src": "pi04",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      1670,
+      2515,
+      380,
+      78
+     ],
+     "fill": "auto",
+     "why": "domena"
+    }
+   ]
+  },
+  {
+   "id": "pi05",
+   "src": "pi05",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      1592,
+      2490,
+      446,
+      98
+     ],
+     "fill": "auto",
+     "why": "domena"
+    }
+   ]
+  },
+  {
+   "id": "pi07",
+   "src": "pi07",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      1700,
+      2519,
+      346,
+      75
+     ],
+     "fill": "auto",
+     "why": "domena"
+    }
+   ]
+  },
+  {
+   "id": "pi08",
+   "src": "pi08",
+   "rect": [
+    0,
+    0,
+    2400,
+    1254
+   ],
+   "width": 1200
+  },
+  {
+   "id": "pi09",
+   "src": "pi09",
+   "rect": [
+    0,
+    0,
+    2400,
+    2400
+   ],
+   "width": 1200,
+   "masks": [
+    {
+     "rect": [
+      1944,
+      2211,
+      342,
+      71
+     ],
+     "fill": "auto",
+     "why": "domena"
+    }
+   ]
+  },
+  {
+   "id": "pi10",
+   "src": "pi10",
+   "rect": [
+    0,
+    0,
+    2400,
+    1254
+   ],
+   "width": 1200,
+   "masks": [
+    {
+     "rect": [
+      2025,
+      1106,
+      289,
+      62
+     ],
+     "fill": "auto",
+     "why": "domena"
+    }
+   ]
+  },
+  {
+   "id": "pi11",
+   "src": "pi11",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      1633,
+      2491,
+      398,
+      77
+     ],
+     "fill": "auto",
+     "why": "domena (zrodlo)"
+    }
+   ]
+  },
+  {
+   "id": "pi12",
+   "src": "pi12",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      1171,
+      2515,
+      875,
+      84
+     ],
+     "fill": "auto",
+     "why": "domena (zrodlo)"
+    }
+   ]
+  },
+  {
+   "id": "pi13",
+   "src": "pi13",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080
+  },
+  {
+   "id": "pi14",
+   "src": "pi14",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080,
+   "masks": [
+    {
+     "rect": [
+      1633,
+      2487,
+      401,
+      81
+     ],
+     "fill": "auto",
+     "why": "domena (zrodlo)"
+    }
+   ]
+  },
+  {
+   "id": "pi16",
+   "src": "pi16",
+   "rect": [
+    0,
+    0,
+    2560,
+    3680
+   ],
+   "width": 1600,
+   "masks": [
+    {
+     "rect": [
+      916,
+      480,
+      505,
+      58
+     ],
+     "fill": "auto",
+     "why": "adres + telefon"
+    },
+    {
+     "rect": [
+      916,
+      538,
+      275,
+      48
+     ],
+     "fill": "auto",
+     "why": "domena"
+    },
+    {
+     "rect": [
+      1428,
+      1842,
+      150,
+      40
+     ],
+     "fill": "auto",
+     "why": "domena w poscie"
+    },
+    {
+     "rect": [
+      818,
+      1846,
+      140,
+      34
+     ],
+     "fill": "auto",
+     "why": "domena w poscie"
+    },
+    {
+     "rect": [
+      2078,
+      1855,
+      118,
+      22
+     ],
+     "fill": "auto",
+     "why": "domena w poscie"
+    }
+   ],
+   "texts": [
+    {
+     "box": [
+      914,
+      118,
+      290,
+      60
+     ],
+     "xy": [
+      920,
+      147
+     ],
+     "text": "Perfekt Invest",
+     "size": 40,
+     "color": "#1d1d1f",
+     "weight": 500,
+     "anchor": "lm"
+    },
+    {
+     "box": [
+      1126,
+      220,
+      300,
+      56
+     ],
+     "xy": [
+      1133,
+      230
+     ],
+     "text": "1284",
+     "size": 34,
+     "color": "#1d1d1f",
+     "weight": 600
+    },
+    {
+     "xy": [
+      1218,
+      230
+     ],
+     "text": "obserwujących",
+     "size": 34,
+     "color": "#1d1d1f",
+     "weight": 400
+    },
+    {
+     "box": [
+      1468,
+      220,
+      300,
+      56
+     ],
+     "xy": [
+      1475,
+      230
+     ],
+     "text": "318",
+     "size": 34,
+     "color": "#1d1d1f",
+     "weight": 600
+    },
+    {
+     "xy": [
+      1542,
+      230
+     ],
+     "text": "obserwowanych",
+     "size": 34,
+     "color": "#1d1d1f",
+     "weight": 400
+    }
+   ]
+  },
+  {
+   "id": "pi17",
+   "src": "pi17",
+   "rect": [
+    0,
+    0,
+    860,
+    2240
+   ],
+   "width": 860,
+   "masks": [
+    {
+     "rect": [
+      24,
+      486,
+      470,
+      46
+     ],
+     "fill": "auto",
+     "why": "adres + telefon"
+    },
+    {
+     "rect": [
+      24,
+      530,
+      220,
+      44
+     ],
+     "fill": "auto",
+     "why": "domena"
+    },
+    {
+     "rect": [
+      494,
+      1344,
+      72,
+      20
+     ],
+     "fill": "auto",
+     "why": "domena w poscie"
+    }
+   ],
+   "texts": [
+    {
+     "box": [
+      508,
+      168,
+      72,
+      48
+     ],
+     "xy": [
+      543,
+      192
+     ],
+     "text": "1284",
+     "size": 34,
+     "color": "#000000",
+     "weight": 600,
+     "anchor": "mm"
+    },
+    {
+     "box": [
+      694,
+      166,
+      76,
+      50
+     ],
+     "xy": [
+      732,
+      192
+     ],
+     "text": "318",
+     "size": 34,
+     "color": "#000000",
+     "weight": 600,
+     "anchor": "mm"
+    },
+    {
+     "box": [
+      300,
+      30,
+      262,
+      48
+     ],
+     "xy": [
+      430,
+      54
+     ],
+     "text": "Perfekt Invest",
+     "size": 32,
+     "color": "#000000",
+     "weight": 600,
+     "anchor": "mm"
+    },
+    {
+     "box": [
+      630,
+      610,
+      140,
+      46
+     ],
+     "xy": [
+      700,
+      635
+     ],
+     "text": "Kontakt",
+     "size": 26,
+     "color": "#000000",
+     "weight": 500,
+     "anchor": "mm"
+    }
+   ]
+  },
+  {
+   "id": "sf01",
+   "src": "sf01",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080
+  },
+  {
+   "id": "sf04",
+   "src": "sf04",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080
+  },
+  {
+   "id": "sf05",
+   "src": "sf05",
+   "rect": [
+    0,
+    0,
+    2160,
+    2160
+   ],
+   "width": 1080
+  },
+  {
+   "id": "sf09",
+   "src": "sf09",
+   "rect": [
+    0,
+    0,
+    2160,
+    3840
+   ],
+   "width": 1080
+  },
+  {
+   "id": "sf10",
+   "src": "sf10",
+   "rect": [
+    0,
+    0,
+    2160,
+    2160
+   ],
+   "width": 1080
+  },
+  {
+   "id": "sf-zanim-cos-zaboli",
+   "src": "sf-zanim-cos-zaboli",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080
+  },
+  {
+   "id": "sf-lista-badan",
+   "src": "sf-lista-badan",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080
+  },
+  {
+   "id": "sf-program-w-liczbach",
+   "src": "sf-program-w-liczbach",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080
+  },
+  {
+   "id": "sf-szkolenie-dla-firm",
+   "src": "sf-szkolenie-dla-firm",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080
+  },
+  {
+   "id": "sf-cytat-z-motylem",
+   "src": "sf-cytat-z-motylem",
+   "rect": [
+    0,
+    0,
+    2160,
+    2700
+   ],
+   "width": 1080
+  },
+  {
+   "id": "ami03-long",
+   "src": "ami03",
+   "rect": [
+    0,
+    3480,
+    2880,
+    6920
+   ],
+   "width": 1400
+  },
+  {
+   "id": "btk-why",
+   "src": "btk",
+   "rect": [
+    0,
+    4000,
+    2758,
+    2950
+   ],
+   "width": 1600
+  }
+ ]
+}

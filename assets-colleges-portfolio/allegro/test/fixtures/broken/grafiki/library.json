@@ -1,0 +1,5 @@
+{
+  "thumb-zepsuta": { "file": "out/thumb-zepsuta.jpg", "alt": "Miniatura testowa", "thumbSafe": true, "ai": false, "kind": "thumb" },
+  "ocr-kontakt": { "file": "out/ocr-kontakt.jpg", "alt": "Grafika z danymi kontaktowymi (OCR)", "thumbSafe": false, "ai": false, "kind": "social" },
+  "portfolio-1": { "file": "out/portfolio-1.jpg", "alt": "Projekt strony – widok desktop", "thumbSafe": false, "ai": false, "kind": "portfolio" }
+}

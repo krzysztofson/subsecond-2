@@ -2,6 +2,7 @@ import { getAttribution, getCalendlyUtm, withUtm } from './attribution';
 import { BOTPOISON_FIELD, getBotpoisonSolution, prepareBotpoison } from './botpoison';
 import { CALENDLY_ORIGIN, CALENDLY_URL } from './config';
 import { trackBooking, trackEvent } from './tracking';
+import { t } from './i18n';
 
 declare global {
   interface Window {
@@ -46,11 +47,22 @@ export const SLOW_AFTER_MS = 8000;
  */
 const READY_AFTER_LOAD_MS = 6000;
 
-const STATUS_TEXT = {
-  loading: 'Loading calendar…',
-  slow: 'Still loading — the calendar is taking longer than usual.',
-  error: 'The calendar couldn’t load here.',
-} as const;
+const STATUS_TEXT_BY_LANG = {
+  en: {
+    loading: 'Loading calendar…',
+    slow: 'Still loading — the calendar is taking longer than usual.',
+    error: 'The calendar couldn’t load here.',
+    open: 'Open calendar in a new tab',
+  },
+  pl: {
+    loading: 'Ładuję kalendarz…',
+    slow: 'Wciąż się ładuje — kalendarz potrzebuje więcej czasu niż zwykle.',
+    error: 'Nie udało się tu załadować kalendarza.',
+    open: 'Otwórz kalendarz w nowej karcie',
+  },
+};
+
+const statusText = () => t(STATUS_TEXT_BY_LANG);
 
 type EmbedState = 'loading' | 'slow' | 'error' | 'ready';
 
@@ -66,8 +78,8 @@ function showStatus(container: HTMLElement): void {
   status.setAttribute('aria-live', 'polite');
   status.innerHTML = `
     <span class="calendly-status__dots" aria-hidden="true"><i></i><i></i><i></i></span>
-    <p class="calendly-status__text">${STATUS_TEXT.loading}</p>
-    <a class="calendly-status__link" target="_blank" rel="noopener">Open calendar in a new tab</a>
+    <p class="calendly-status__text">${statusText().loading}</p>
+    <a class="calendly-status__link" target="_blank" rel="noopener">${statusText().open}</a>
   `;
   status.querySelector('a')!.href = withUtm(CALENDLY_URL);
   container.appendChild(status);
@@ -82,7 +94,7 @@ function setState(container: HTMLElement, state: EmbedState): void {
     return;
   }
   const text = status?.querySelector('.calendly-status__text');
-  if (text) text.textContent = STATUS_TEXT[state];
+  if (text) text.textContent = statusText()[state];
 }
 
 /** Render the Calendly widget into a `[data-calendly-embed]` container (once). */

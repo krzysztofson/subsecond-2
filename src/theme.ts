@@ -7,6 +7,8 @@
  * with it.
  */
 
+import { t } from './i18n';
+
 export const THEME_KEY = 'subsecond-b-theme';
 
 export type Theme = 'light' | 'dark';
@@ -24,7 +26,12 @@ export function applyTheme(theme: Theme): void {
   document.body.classList.toggle('t-onyx', theme === 'dark');
   document.documentElement.style.colorScheme = theme;
   document.querySelectorAll<HTMLButtonElement>('[data-theme-toggle]').forEach((btn) => {
-    btn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+    btn.setAttribute(
+      'aria-label',
+      theme === 'dark'
+        ? t({ en: 'Switch to light mode', pl: 'Włącz tryb jasny' })
+        : t({ en: 'Switch to dark mode', pl: 'Włącz tryb ciemny' }),
+    );
   });
 }
 
