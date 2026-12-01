@@ -21,9 +21,10 @@ npm test         # run unit tests
 ## Structure
 
 - `index.html` + `src/styles/b.css` — homepage (EN only, CSS-only animation)
+- `social-media/index.html`, `clinic-websites/index.html` — EN versions of the two landing pages (`/social-media/`, `/clinic-websites/`); the EN homepage links to them from cards under Services and from the footer
 - `pl/index.html` — Polish homepage (`/pl/`), a translation of `index.html` plus cards linking to the two PL landing pages; the EN/PL switch in each nav links the two homepages (`hreflang` alternates in both heads)
 - `pl/social-media/index.html` — PL landing page for social media (`/pl/social-media/`), built around the plastic surgery clinic case study (before/after table, best post, ROI)
-- `pl/strony-dla-klinik/index.html` — PL landing page for clinic websites (`/pl/strony-dla-klinik/`)
+- `pl/strony-dla-klinik/index.html` — PL landing page for clinic websites (`/pl/strony-dla-klinik/`). Each landing page's EN/PL switch and `hreflang` tags point to its counterpart in the other language
 - `src/i18n.ts` — script-generated text (form and calendar status, cookie notice, theme toggle label) follows `<html lang>`
 - `src/site.ts` — entry for the homepages and PL landing pages: attribution, GA4/pixel page view, booking modal, before/after sliders, video review form
 - `src/forms.ts` — free video review form: JSON post to Formspark with UTMs, inline success/error, `video_review_submit` GA4 event

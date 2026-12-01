@@ -108,6 +108,8 @@ export default defineConfig({
         main: 'index.html',
         revenueReview: 'revenue-review.html',
         allegroApi: 'allegro-api.html',
+        socialMedia: 'social-media/index.html',
+        clinicWebsites: 'clinic-websites/index.html',
         homePl: 'pl/index.html',
         socialMediaPl: 'pl/social-media/index.html',
         clinicWebsitesPl: 'pl/strony-dla-klinik/index.html',
