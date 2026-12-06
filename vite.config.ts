@@ -5,7 +5,7 @@ import { GA_ID, OPENAI_PIXEL_ID } from './src/config';
 
 /**
  * Inject the OpenAI Measurement Pixel (right after <meta charset>, so early
- * events aren't lost) and GA4 (deferred to idle, end of <body>) into every HTML page.
+ * events aren't lost) and GA4 (stub + async gtag.js, also at the top of <head>) into every HTML page.
  * Pixel debug logging is on for localhost or with `?oaiq_debug=1`.
  */
 function injectTracking(): Plugin {
@@ -27,27 +27,21 @@ function injectTracking(): Plugin {
       });
     </script>`;
 
+  // GA4 bootstrap goes into <head>, before every other script: dataLayer and the
+  // gtag() stub exist from the first moment, so any event — even one fired
+  // before gtag.js arrives, or when it never arrives — is queued, not dropped.
+  // gtag.js itself loads async right away (it doesn't block rendering); deferring
+  // it to idle lost short sessions. `?ga_debug=1` turns on GA4 DebugView.
   const ga = `<script>
       window.dataLayer = window.dataLayer || [];
       function gtag() {
         dataLayer.push(arguments);
       }
+      window.gtag = gtag;
       gtag("js", new Date());
-      gtag("config", "${GA_ID}");
-      (function () {
-        function loadGA() {
-          var s = document.createElement("script");
-          s.src = "https://www.googletagmanager.com/gtag/js?id=${GA_ID}";
-          s.async = true;
-          document.head.appendChild(s);
-        }
-        if ("requestIdleCallback" in window) {
-          requestIdleCallback(loadGA, { timeout: 3000 });
-        } else {
-          setTimeout(loadGA, 2500);
-        }
-      })();
-    </script>`;
+      gtag("config", "${GA_ID}", /[?&]ga_debug=1(&|$)/.test(location.search) ? { debug_mode: true } : {});
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>`;
 
   return {
     name: 'inject-tracking',
@@ -55,8 +49,7 @@ function injectTracking(): Plugin {
       order: 'pre',
       handler(html) {
         return html
-          .replace(/(<meta charset="[^"]*" \/>)/i, `$1\n    ${pixel}`)
-          .replace(/<\/body>/, `    ${ga}\n  </body>`);
+          .replace(/(<meta charset="[^"]*" \/>)/i, `$1\n    ${ga}\n    ${pixel}`);
       },
     },
   };

@@ -8,12 +8,29 @@ declare global {
   interface Window {
     oaiq?: (...args: unknown[]) => void;
     gtag?: (...args: unknown[]) => void;
+    dataLayer?: unknown[];
   }
 }
 
-/** GA4 funnel event. */
+/**
+ * The page's gtag, or the same queueing stub the <head> snippet defines if it
+ * is somehow missing. gtag.js only reads `arguments` objects from dataLayer
+ * (plain arrays are ignored), hence the `arguments` push.
+ */
+function gtag(...args: unknown[]): void {
+  if (!window.gtag) {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () {
+      // eslint-disable-next-line prefer-rest-params
+      window.dataLayer!.push(arguments);
+    };
+  }
+  window.gtag(...args);
+}
+
+/** GA4 funnel event. Queued in dataLayer until gtag.js has loaded. */
 export function trackEvent(name: string, params: Record<string, unknown> = {}): void {
-  window.gtag?.('event', name, params);
+  gtag('event', name, params);
 }
 
 /** OpenAI pixel page view — the pixel does not track these automatically. */

@@ -1,4 +1,4 @@
-import { captureAttribution } from './attribution';
+import { captureAttribution, captureSessionOrigin } from './attribution';
 import { initCalendly, initFallbackForms, loadCalendly, mountEmbed } from './booking';
 import { initNotice } from './notice';
 import { initThemeToggle } from './theme';
@@ -11,6 +11,7 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
 /* ---------------------------------------------------------------- */
 
 const attribution = captureAttribution();
+captureSessionOrigin();
 trackPageView('revenue-review', 'Revenue review LP');
 trackEvent('openai_lp_view', {
   utm_source: attribution.utm_source,
