@@ -1,4 +1,4 @@
-import { getAttribution } from './attribution';
+import { getLeadAttribution } from './attribution';
 import { BOTPOISON_FIELD, getBotpoisonSolution, prepareBotpoison } from './botpoison';
 import { trackEvent } from './tracking';
 import { t } from './i18n';
@@ -82,9 +82,8 @@ export function initReviewForms(root: ParentNode = document): void {
       const payload = {
         ...fields,
         ...(siteUrl ? { site_url: siteUrl } : {}),
-        ...getAttribution(),
+        ...getLeadAttribution(),
         placement,
-        landing_page: window.location.pathname,
       };
 
       setState(form, 'sending');
@@ -98,7 +97,12 @@ export function initReviewForms(root: ParentNode = document): void {
         });
         if (!res.ok) throw new Error(`Form endpoint answered ${res.status}`);
         setState(form, 'sent');
-        trackEvent('video_review_submit', { placement });
+        // Beacon transport: the hit survives the page being hidden or closed right after.
+        trackEvent('video_review_submit', {
+          placement,
+          page_location: window.location.href,
+          transport_type: 'beacon',
+        });
       } catch {
         setState(form, 'error');
         trackEvent('video_review_error', { placement });

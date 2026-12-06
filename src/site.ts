@@ -3,7 +3,7 @@
  * page: this only wires attribution, measurement, booking, the
  * before/after sliders and the review form.
  */
-import { captureAttribution } from './attribution';
+import { captureAttribution, captureSessionOrigin } from './attribution';
 import { initBookingModal, initCalendly, loadCalendly } from './booking';
 import { initCompareSliders } from './compare';
 import { initReviewForms } from './forms';
@@ -12,6 +12,7 @@ import { initThemeToggle } from './theme';
 import { trackEvent, trackPageView } from './tracking';
 
 captureAttribution();
+captureSessionOrigin();
 trackPageView(document.body.dataset.page ?? 'home', document.body.dataset.pageName ?? 'Homepage');
 
 const footerYear = document.getElementById('footer-year');

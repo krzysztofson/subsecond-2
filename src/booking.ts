@@ -1,4 +1,4 @@
-import { getAttribution, getCalendlyUtm, withUtm } from './attribution';
+import { getCalendlyUtm, getLeadAttribution, withUtm } from './attribution';
 import { BOTPOISON_FIELD, getBotpoisonSolution, prepareBotpoison } from './botpoison';
 import { CALENDLY_ORIGIN, CALENDLY_URL } from './config';
 import { trackBooking, trackEvent } from './tracking';
@@ -258,8 +258,7 @@ export function initFallbackForms(): void {
       if (button) button.disabled = true;
 
       const fields: Record<string, string | undefined> = {
-        ...getAttribution(),
-        landing_page: window.location.pathname,
+        ...getLeadAttribution(),
       };
       try {
         fields[BOTPOISON_FIELD] = (await getBotpoisonSolution()) ?? undefined;

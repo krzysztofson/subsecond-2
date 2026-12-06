@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi, type Mock } from 'vitest';
-import { ATTRIBUTION_KEY } from './attribution';
+import { ATTRIBUTION_KEY, SESSION_ORIGIN_KEY } from './attribution';
 import { getBotpoisonSolution } from './botpoison';
 import { initReviewForms, normalizeSiteUrl } from './forms';
 
@@ -70,6 +70,10 @@ describe('initReviewForms', () => {
 
   it('should post JSON with the normalised URL and stored attribution, then show success', async () => {
     sessionStorage.setItem(ATTRIBUTION_KEY, JSON.stringify({ utm_source: 'openai', utm_campaign: 'spring' }));
+    sessionStorage.setItem(
+      SESSION_ORIGIN_KEY,
+      JSON.stringify({ landing_page: '/pl/?utm_source=openai', referrer: 'https://www.google.com/' }),
+    );
     const form = render();
     fill(form, 'yourclinic.com');
 
@@ -86,12 +90,36 @@ describe('initReviewForms', () => {
       email: 'owner@clinic.com',
       utm_source: 'openai',
       utm_campaign: 'spring',
+      utm_medium: '',
+      utm_content: '',
+      referrer: 'https://www.google.com/',
+      landing_page: '/pl/?utm_source=openai',
+      submitted_page: window.location.pathname + window.location.search,
       placement: 'home',
       _botpoison: 'SOLUTION',
     });
     expect(form.dataset.state).toBe('sent');
     expect(form.querySelector('[data-form-status]')!.textContent).toMatch(/on its way/);
-    expect(gtag).toHaveBeenCalledWith('event', 'video_review_submit', { placement: 'home' });
+    expect(gtag).toHaveBeenCalledWith('event', 'video_review_submit', {
+      placement: 'home',
+      page_location: window.location.href,
+      transport_type: 'beacon',
+    });
+  });
+
+  it('should queue the GA4 event in dataLayer when gtag is not defined yet', async () => {
+    delete window.gtag;
+    window.dataLayer = [];
+    const form = render();
+    fill(form, 'yourclinic.com');
+
+    form.dispatchEvent(new Event('submit', { cancelable: true }));
+    await flush();
+
+    const queued = window.dataLayer.map((entry) => Array.from(entry as ArrayLike<unknown>));
+    expect(queued).toContainEqual(['event', 'video_review_submit', expect.objectContaining({ placement: 'home' })]);
+    // gtag.js only replays `arguments` objects, not arrays.
+    expect(Array.isArray(window.dataLayer[0])).toBe(false);
   });
 
   it('should not send an unusable website address', async () => {

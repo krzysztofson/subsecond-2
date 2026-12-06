@@ -45,6 +45,63 @@ export function captureAttribution(search: string = window.location.search): Att
   return stored;
 }
 
+export const SESSION_ORIGIN_KEY = 'subsecond-origin';
+
+/** Where this session started: the first page and the referrer that brought the visitor to it. */
+export interface SessionOrigin {
+  landing_page: string;
+  referrer: string;
+}
+
+/**
+ * Remember the session's first page and first referrer. Later pages in the
+ * same tab keep the stored values. Call on every page entry.
+ */
+export function captureSessionOrigin(
+  location: Pick<Location, 'pathname' | 'search'> = window.location,
+  referrer: string = document.referrer,
+): SessionOrigin {
+  const existing = getSessionOrigin();
+  if (existing) return existing;
+  const origin: SessionOrigin = { landing_page: location.pathname + location.search, referrer };
+  try {
+    sessionStorage.setItem(SESSION_ORIGIN_KEY, JSON.stringify(origin));
+  } catch {
+    // Storage blocked — getLeadAttribution falls back to the current page.
+  }
+  return origin;
+}
+
+export function getSessionOrigin(): SessionOrigin | null {
+  try {
+    const raw = sessionStorage.getItem(SESSION_ORIGIN_KEY);
+    return raw ? (JSON.parse(raw) as SessionOrigin) : null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Everything a lead should carry about its source: the session's UTMs (empty
+ * strings when absent, so every submission has the same columns), the first
+ * referrer and landing page of the session, and the page it was sent from.
+ */
+export function getLeadAttribution(): Record<string, string> {
+  const attr = getAttribution();
+  const origin = getSessionOrigin();
+  const here = window.location.pathname + window.location.search;
+  return {
+    ...attr,
+    utm_source: attr.utm_source ?? '',
+    utm_medium: attr.utm_medium ?? '',
+    utm_campaign: attr.utm_campaign ?? '',
+    utm_content: attr.utm_content ?? '',
+    referrer: origin?.referrer ?? document.referrer,
+    landing_page: origin?.landing_page ?? here,
+    submitted_page: here,
+  };
+}
+
 /** UTM fields in the shape Calendly.initInlineWidget expects. */
 export function getCalendlyUtm(): Record<string, string> {
   const attr = getAttribution();

@@ -2,8 +2,11 @@ import { beforeEach, describe, expect, it } from 'vitest';
 import {
   ATTRIBUTION_KEY,
   captureAttribution,
+  captureSessionOrigin,
   getAttribution,
   getCalendlyUtm,
+  getLeadAttribution,
+  getSessionOrigin,
   withUtm,
 } from './attribution';
 
@@ -54,5 +57,27 @@ describe('attribution', () => {
     expect(url.searchParams.get('utm_source')).toBe('openai');
     expect(url.searchParams.get('hide_gdpr_banner')).toBe('1');
     expect(url.searchParams.has('oppref')).toBe(false);
+  });
+
+  it('should keep the first landing page and referrer of the session', () => {
+    sessionStorage.clear();
+    captureSessionOrigin({ pathname: '/pl/', search: '?utm_source=test' }, 'https://www.linkedin.com/');
+    captureSessionOrigin({ pathname: '/pl/social-media/', search: '' }, 'https://subsecond.app/pl/');
+    expect(getSessionOrigin()).toEqual({ landing_page: '/pl/?utm_source=test', referrer: 'https://www.linkedin.com/' });
+  });
+
+  it('should give a lead every attribution column, with the page it was sent from', () => {
+    sessionStorage.clear();
+    captureAttribution('?utm_source=test&utm_medium=test');
+    captureSessionOrigin({ pathname: '/', search: '?utm_source=test&utm_medium=test' }, '');
+    expect(getLeadAttribution()).toEqual({
+      utm_source: 'test',
+      utm_medium: 'test',
+      utm_campaign: '',
+      utm_content: '',
+      referrer: '',
+      landing_page: '/?utm_source=test&utm_medium=test',
+      submitted_page: window.location.pathname + window.location.search,
+    });
   });
 });

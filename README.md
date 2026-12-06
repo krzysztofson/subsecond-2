@@ -27,7 +27,7 @@ npm test         # run unit tests
 - `pl/strony-dla-klinik/index.html` — PL landing page for clinic websites (`/pl/strony-dla-klinik/`). Each landing page's EN/PL switch and `hreflang` tags point to its counterpart in the other language
 - `src/i18n.ts` — script-generated text (form and calendar status, cookie notice, theme toggle label) follows `<html lang>`
 - `src/site.ts` — entry for the homepages and PL landing pages: attribution, GA4/pixel page view, booking modal, before/after sliders, video review form
-- `src/forms.ts` — free video review form: JSON post to Formspark with UTMs, inline success/error, `video_review_submit` GA4 event
+- `src/forms.ts` — free video review form: JSON post to Formspark with UTMs, first referrer, first landing page and `submitted_page`; inline success/error, `video_review_submit` GA4 event (beacon transport)
 - `src/botpoison.ts` — Botpoison spam protection for both Formspark forms; solving starts when a visitor focuses a form
 - `src/styles/widgets.css` — booking modal, Calendly loading state, cookie notice and slider, themed via `--w-*` properties
 - `src/theme.ts` — Pearl / Onyx switch; an inline script in each page applies the stored or system theme before first paint
@@ -36,7 +36,7 @@ npm test         # run unit tests
 - `allegro-api.html` — static PL page at `/allegro-api` describing the Allegro REST API app (the URL in its `User-Agent` header; `noindex`); no JS needed, inline styles; `public/_redirects` sends `/allegro-api/` to it with a 301 and `public/_headers` adds `charset=utf-8` to its Content-Type (Cloudflare serves bare `text/html`)
 - `src/booking.ts` — Calendly: lazy embeds, booking modal, funnel + conversion tracking from Calendly's postMessage events
 - `src/attribution.ts` — keeps UTMs and `oppref` in `sessionStorage` for the session and passes UTMs to Calendly
-- `src/tracking.ts` — `oaiq` (OpenAI pixel) and `gtag` (GA4) wrappers
+- `src/tracking.ts` — `oaiq` (OpenAI pixel) and `gtag` (GA4) wrappers; GA4 events queue in `dataLayer` until gtag.js loads (the stub and gtag.js are injected at the top of `<head>`; `?ga_debug=1` turns on DebugView)
 - `src/notice.ts` — informational cookie notice (tracking does not depend on it)
 
 ## Notes
