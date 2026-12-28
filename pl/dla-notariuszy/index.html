@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aplikacja i strona dla notariuszy — subsecond</title>
+    <meta
+      name="description"
+      content="Aplikacja i strona z zapisami dla kancelarii notarialnej. Dane z maila trafiają do projektu aktu, a błędy w numerze PESEL, metrażu i hipotece widać przed podpisaniem."
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="https://subsecond.app/pl/dla-notariuszy/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:url" content="https://subsecond.app/pl/dla-notariuszy/" />
+    <meta property="og:title" content="Dane z maila same trafiają do aktu" />
+    <meta
+      property="og:description"
+      content="Aplikacja i strona z zapisami dla kancelarii notarialnej. Zobacz pięć scen, od zapisu klienta do repertorium."
+    />
+    <meta property="og:image" content="https://subsecond.app/portfolio/notary-app.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://assets.calendly.com" />
+    <link rel="preconnect" href="https://calendly.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Brygada+1918:ital,wght@0,400..600;1,400..600&family=Hanken+Grotesk:wght@400..600&family=Instrument+Sans:wght@400..700&family=Unbounded:wght@300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/widgets.css" />
+    <link rel="stylesheet" href="/src/styles/b.css" />
+    <link rel="stylesheet" href="/src/styles/notary.css" />
+  </head>
+  <body class="pr" data-page="notary-pl" data-page-name="Notary LP (PL)">
+    <script>
+      // Pick Pearl (light) or Onyx (dark) before first paint; src/theme.ts takes over after load.
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem('subsecond-b-theme'); } catch (e) {}
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        if (t === 'dark') document.body.classList.add('t-onyx');
+        document.documentElement.style.colorScheme = t;
+      })();
+    </script>
+    <header id="top" class="pr-hero">
+      <div class="pr-light" aria-hidden="true"></div>
+      <nav class="glass pr-nav" aria-label="Główna">
+        <a href="/pl/" class="pr-logo">subsecond</a>
+        <div class="pr-links">
+          <a href="#sceny">Jak to działa</a>
+          <a href="#efekty">Efekty</a>
+          <a href="#oferta">Co dostajesz</a>
+          <a href="#tajemnica">Tajemnica i AI</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <button type="button" class="pr-theme" data-theme-toggle aria-label="Włącz tryb ciemny">
+          <svg class="ic i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg
+          ><svg class="ic i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"></path></svg>
+        </button>
+        <a href="#book" class="btn btn-ink" style="min-height: 44px; padding: 0 18px; font-size: 14px" data-booking-cta="nav">Umów pokaz</a>
+      </nav>
+      <div class="wrap lp-hero nt-hero">
+        <div class="lp-hero-copy">
+          <h1 class="disp pr-h1">
+            <span style="display: block">Dane z maila same trafiają do aktu.</span
+            ><span class="pr-h1-acc" style="display: block">Ty sprawdzasz i podpisujesz.</span>
+          </h1>
+          <p class="pr-sub">
+            Aplikacja i strona dla kancelarii notarialnej. Klient zapisuje się online, projekt powstaje z Twojego szablonu,
+            a literówkę w numerze PESEL, zły metraż i hipotekę widzisz, zanim strony usiądą przy stole.
+          </p>
+          <div class="pr-ctas">
+            <a href="#book" class="btn btn-ink" data-booking-cta="hero"
+              ><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg
+              >Umów 20-minutowy pokaz</a
+            >
+            <a href="#sceny" class="pr-link">Zobacz, jak to działa</a>
+          </div>
+        </div>
+        <figure class="glass nt-frame" data-scene="mail" data-steps="1800 900 520 520 1700 520 520 1200 950 1150 700 950 5200">
+          <div class="nt-app" aria-hidden="true">
+            <div class="nt-bar"><b class="brand">Kancelaria Notarialna</b><span class="on">Projekty</span><span>Skrzynka <i>5</i></span><span>Dokumenty</span><span>Klienci</span></div>
+            <div class="nt-strip" data-at="9">
+              <span data-say="0:Do uzupełnienia: 6|2:Do uzupełnienia: 5|3:Do uzupełnienia: 4|5:Do uzupełnienia: 3|6:Do uzupełnienia: 2|7:Do uzupełnienia: 1|9:Dane kompletne">Dane kompletne</span>
+              <span class="nt-btn main" data-at="10" data-tap="11" data-say="0:Oznacz jako gotowy|12:Akt gotowy">Akt gotowy</span>
+            </div>
+            <div class="nt-desk nt-mail2">
+              <div class="left">
+                <div class="nt-paper">
+                  <span class="muted">Wiadomość od: Marcin Zalewski</span>
+                  <p class="h">Dane kupującego do aktu</p>
+                  <div class="lines">
+                    <span class="row"><span class="nt-hl" data-at="1" data-fly="2" data-to="#nt-name">Marcin Zalewski</span>,</span>
+                    <span class="row">rodzice: <span class="nt-hl" data-at="1" data-fly="3" data-to="#nt-parents">Piotr i Ewa</span>,</span>
+                    <span class="row">PESEL: <span class="nt-hl bad" data-at="1">88110299792</span>,</span>
+                    <span class="row">dowód: <span class="nt-hl" data-at="1" data-fly="5" data-to="#nt-doc">AAA 000002</span>,</span>
+                    <span class="row">adres: <span class="nt-hl" data-at="1" data-fly="6" data-to="#nt-address">ul. Wiśniowa 8, Piaseczno</span>.</span>
+                    <span class="row">Zapłacę do <span class="nt-hl" data-at="1" data-fly="7" data-to="#nt-due">25 stycznia 2027</span>.</span>
+                  </div>
+                </div>
+                <div data-in="4">
+                  <div class="nt-note fix" data-at="9">
+                    <span class="lvl" data-say="0:PESEL, kupujący|9:PESEL poprawiony">PESEL poprawiony</span>
+                    <b data-say="0:Ten PESEL ma błąd. Może to:|9:Dwie cyfry były zamienione.">Dwie cyfry były zamienione.</b>
+                    <span class="nt-link" data-tap="8" data-fly="9" data-to="#nt-pesel">88110299972</span>
+                  </div>
+                </div>
+              </div>
+              <div class="nt-paper">
+                <span class="muted">Projekt, wymaga sprawdzenia przez notariusza</span>
+                <p class="h big">Umowa sprzedaży mieszkania</p>
+                <p class="deed" style="margin-top: 0.7em"><span class="nt-v land" id="nt-name" data-at="2">Marcin Zalewski</span>, imiona rodziców: <span class="nt-v land" id="nt-parents" data-at="3">Piotr i Ewa</span>, PESEL <span class="nt-v land" id="nt-pesel" data-at="9">88110299972</span>, dowód osobisty <span class="nt-v land" id="nt-doc" data-at="5">AAA 000002</span>, adres zamieszkania: <span class="nt-v land" id="nt-address" data-at="6">ul. Wiśniowa 8, Piaseczno</span>, dalej jako Kupujący.</p>
+                <p class="para">§ 2. Sprzedaż, zapłata i wydanie</p>
+                <p class="deed">Kupujący kupuje lokal za cenę <span class="nt-v">685&nbsp;000,00&nbsp;zł</span>. Termin zapłaty całej ceny: <span class="nt-v land" id="nt-due" data-at="7">25 stycznia 2027 r.</span></p>
+              </div>
+            </div>
+          </div>
+          <figcaption>Dane z maila kupującego trafiają do aktu, a przestawione cyfry w numerze PESEL wychodzą od razu.</figcaption>
+        </figure>
+      </div>
+    </header>
+
+    <main>
+      <section id="sceny" class="pr-sec" style="padding-top: 72px">
+        <span class="pr-pool" aria-hidden="true" style="left: -4%; top: 14%; width: 620px; height: 520px"></span>
+        <span class="pr-pool" aria-hidden="true" style="right: -6%; top: 58%; width: 620px; height: 520px"></span>
+        <div class="wrap">
+          <div class="lp-head" style="margin-bottom: 64px">
+            <h2 class="disp pr-h2" style="max-width: 15em">Od zapisu klienta do numeru w repertorium.</h2>
+            <p class="pr-lead" style="max-width: 44em">
+              Pięć scen z wersji pokazowej aplikacji. Osoby, adresy i numery są zmyślone. Liczby obok scen to szacunek dla
+              przykładowej kancelarii, która dostaje 58 zgłoszeń miesięcznie.
+            </p>
+          </div>
+          <ol class="nt-rows">
+          <li class="nt-row">
+            <div class="nt-copy">
+              <h3 class="pr-t">Klient zapisuje się sam, także o 21:47</h3>
+              <p class="pr-d">Na stronie kancelarii wybiera sprawę i termin. W aplikacji od razu powstają wizyta, karta klienta i projekt aktu z szablonu, więc nikt niczego nie przepisuje.</p>
+              <ul class="nt-marks">
+                <li><span class="nt-fix"><span class="nt-sr">z </span><s>14</s><span class="nt-sr"> na </span><b>58</b></span><span>zapisów i zgłoszeń miesięcznie, 44% poza godzinami pracy</span></li>
+                <li><span class="nt-fix"><span class="nt-sr">z </span><s>19%</s><span class="nt-sr"> na </span><b>6%</b></span><span>klientów nie przychodzi na umówioną wizytę</span></li>
+                <li><span class="nt-mark">37</span><span>projektów miesięcznie zakłada się przy rezerwacji</span></li>
+              </ul>
+            </div>
+            <figure class="glass nt-frame" data-scene="booking" data-pointer="touch" data-steps="900 950 450 950 450 950 450 950 800 700 900 5200">
+              <div class="nt-app" aria-hidden="true">
+                <div class="nt-desk nt-book">
+                  <div class="nt-phone">
+                    <div class="clock"><span>21:47</span><span>Kancelaria Notarialna</span></div>
+                    <p class="h">Umów wizytę u notariusza</p>
+                    <div class="nt-choice pick" data-at="2" data-tap="1"><b>Sprzedaż mieszkania</b><span class="muted">90 min</span></div>
+                    <div class="nt-choice"><b>Testament</b><span class="muted">45 min</span></div>
+                    <div class="nt-choice"><b>Umowa spółki z o.o.</b><span class="muted">75 min</span></div>
+                    <p class="q">Kiedy?</p>
+                    <div class="nt-days">
+                      <div class="nt-choice"><b>Poniedziałek</b><span class="muted">11 stycznia</span></div>
+                      <div class="nt-choice pick" data-at="4" data-tap="3"><b>Wtorek</b><span class="muted">12 stycznia</span></div>
+                    </div>
+                    <div class="nt-hours" data-in="4"><span class="nt-btn main plain" data-at="6" data-tap="5">10:00</span><span class="nt-btn">13:00</span><span class="nt-btn">15:00</span></div>
+                    <span class="nt-btn main wide" data-at="6" data-tap="7" data-say="0:Umów wizytę|6:Umów wizytę: 12 stycznia, 10:00">Umów wizytę: 12 stycznia, 10:00</span>
+                    <div class="nt-done" data-in="8">
+                      <p class="h">Do zobaczenia we wtorek o 10:00</p>
+                      <ul><li><b>Co przygotować</b></li><li>Akt nabycia mieszkania</li><li>Zaświadczenie o niezaleganiu z opłatami</li><li>Świadectwo energetyczne</li></ul>
+                    </div>
+                  </div>
+                  <div class="nt-made">
+                    <div class="nt-paper" data-in="0">
+                      <p class="h">Wtorek, 12 stycznia</p>
+                      <div class="nt-slots"><span class="muted">9:00</span><div>Pełnomocnictwo, Teresa Wilk</div><span class="muted">10:00</span><span class="nt-swap"><div data-in="0" data-out="8">wolny termin</div><div class="new" data-in="8">Anna Rogal, sprzedaż mieszkania</div></span><span class="muted">11:30</span><div>Testament, Ryszard Mazurek</div></div>
+                    </div>
+                    <div class="nt-paper" data-in="9"><span class="muted">Nowa karta klienta, ze strony</span><p class="h">Anna Rogal</p></div>
+                    <div class="nt-paper" data-in="10">
+                      <div class="nt-tile"><div><span class="muted">Nowy projekt aktu</span><p class="h">Sprzedaż mieszkania</p><span class="nt-tag" style="margin-top: 0.7em">Zapytaj o braki</span></div><div class="nt-lines"><i class="full" data-at="10"></i><i class="full" data-at="10"></i><i></i><i></i><i></i></div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <figcaption>Klientka wybiera termin na telefonie, a w kancelarii pojawiają się wizyta, karta klienta i projekt aktu.</figcaption>
+            </figure>
+          </li>
+          <li class="nt-row">
+            <div class="nt-copy">
+              <h3 class="pr-t">Braki wychodzą przed otwarciem aktu</h3>
+              <p class="pr-d">Aplikacja porównuje projekt z księgą wieczystą, kartoteką i listą dokumentów. Zły metraż poprawiasz jednym kliknięciem, a o brakujący dokument tak samo szybko pytasz klienta.</p>
+              <ul class="nt-marks">
+                <li><span class="nt-fix"><span class="nt-sr">z </span><s>95 min</s><span class="nt-sr"> na </span><b>28 min</b></span><span>na przygotowanie projektu aktu</span></li>
+                <li><span class="nt-fix"><span class="nt-sr">z </span><s>3,4</s><span class="nt-sr"> na </span><b>1,1</b></span><span>rundy pytań do klienta w jednej sprawie</span></li>
+                <li><span class="nt-mark">3,2</span><span>braku wykrytego średnio w sprawie, zanim otworzysz akt</span></li>
+              </ul>
+            </div>
+            <figure class="glass nt-frame" data-scene="check" data-steps="1000 950 1300 650 650 1100 950 1000 950 1300 950 5200">
+              <div class="nt-app" aria-hidden="true">
+                <div class="nt-bar"><b class="brand">Kancelaria Notarialna</b><span class="on">Projekty</span><span>Skrzynka <i>5</i></span><span>Dokumenty</span><span>Klienci</span></div>
+                <div class="nt-strip" data-at="9">
+                  <span data-say="0:Barbara Lisowska i Marcin Zalewski|3:Uwagi AI: 3. Do poprawy: 2.|7:Uwagi AI: 2. Do poprawy: 1.|9:Nic nie blokuje podpisania">Nic nie blokuje podpisania</span>
+                  <span class="nt-btn" data-tap="1" data-say="0:Sprawdź akt z AI|2:Sprawdzam…|5:Sprawdź ponownie">Sprawdź ponownie</span>
+                </div>
+                <div class="nt-desk nt-check">
+                  <div class="nt-paper">
+                    <span class="nt-scan" data-at="2" data-out="4"></span>
+                    <p class="h big">Umowa sprzedaży mieszkania</p>
+                    <p class="para" style="margin-top: 0.9em">§ 1. Przedmiot umowy</p>
+                    <p class="deed">Sprzedający oświadcza, że jest właścicielem lokalu mieszkalnego, adres: <span class="nt-v">ul. Lipowa 14 m. 7, Warszawa</span>, powierzchnia: <span class="nt-v nt-swap"><span data-in="0" data-out="7">58,40&nbsp;m²</span><span class="new" data-in="7">54,30&nbsp;m²</span></span>, księga wieczysta nr <span class="nt-v">WA4M/00999101/2</span>.</p>
+                    <p class="para">§ 2. Sprzedaż, zapłata i wydanie</p>
+                    <p class="deed">Sprzedający sprzedaje Kupującemu opisany wyżej lokal za cenę <span class="nt-v">685&nbsp;000,00&nbsp;zł</span>.</p>
+                    <div class="nt-clause" data-at="9"><p class="deed">Z ceny Kupujący zapłaci kwotę 210&nbsp;000,00&nbsp;zł bezpośrednio na rachunek wierzyciela, tytułem spłaty kredytu zabezpieczonego hipoteką.</p></div>
+                  </div>
+                  <div class="notes">
+                    <div data-in="3"><div class="nt-note fix red" data-at="7"><span class="lvl" data-say="0:AI: do poprawy|7:Poprawione">Poprawione</span><b>Inna powierzchnia niż w księdze</b>W akcie 58,40&nbsp;m², w księdze 54,30&nbsp;m².<span class="act nt-link" data-tap="6">Wstaw 54,30&nbsp;m²</span></div></div>
+                    <div data-in="4"><div class="nt-note fix red" data-at="9"><span class="lvl" data-say="0:AI: do poprawy|9:Poprawione">Poprawione</span><b>Hipoteka 210&nbsp;000&nbsp;zł</b>Bank ma wpis w dziale IV księgi.<span class="act nt-link" data-tap="8">Dopisz spłatę z ceny</span></div></div>
+                    <div data-in="5"><div class="nt-note fix" data-at="11"><span class="lvl" data-say="0:AI: uwaga|11:Wysłano do: Barbara Lisowska">Wysłano do: Barbara Lisowska</span><b>Nie ma świadectwa energetycznego</b><span class="act nt-link" data-tap="10">Zapytaj klienta</span></div></div>
+                  </div>
+                </div>
+              </div>
+              <figcaption>Aplikacja porównuje akt z księgą wieczystą. Każda uwaga ma gotową poprawkę albo pytanie do klienta.</figcaption>
+            </figure>
+          </li>
+          <li class="nt-row">
+            <div class="nt-copy">
+              <h3 class="pr-t">Zastrzeżony PESEL zatrzymuje sprawę w porę</h3>
+              <p class="pr-d">Jedno kliknięcie sprawdza numery PESEL, księgę wieczystą i ryzyko AML. Wynik z datą zostaje w sprawie, a jeśli coś blokuje podpisanie, widzisz to przed sporządzeniem aktu.</p>
+              <ul class="nt-marks">
+                <li><span class="nt-fix"><span class="nt-sr">z </span><s>22 min</s><span class="nt-sr"> na </span><b>4 min</b></span><span>na weryfikację dokumentów i rejestrów w sprawie</span></li>
+                <li><span class="nt-mark">96%</span><span>błędów w danych wykrytych przed projektem</span></li>
+                <li><span class="nt-mark">100%</span><span>spraw sprawdzonych w rejestrach</span></li>
+              </ul>
+            </div>
+            <figure class="glass nt-frame" data-scene="registers" data-steps="900 1400 500 950 900 600 900 700 5200">
+              <div class="nt-app" aria-hidden="true">
+                <div class="nt-bar"><b class="brand">Kancelaria Notarialna</b><span>Projekty</span><span>Skrzynka <i>5</i></span><span class="on">Dokumenty</span><span>Klienci</span></div>
+                <div class="nt-desk nt-reg">
+                  <div class="nt-paper nt-photo">
+                    <span class="nt-scan" data-at="1" data-out="3"></span>
+                    <span class="muted">Zdjęcie z telefonu</span>
+                    <p class="h">Kartka z danymi klientki</p>
+                    <div class="lines">
+                      <span class="row"><span class="nt-hl" data-at="2">Joanna Sikora</span></span>
+                      <span class="row">PESEL <span class="nt-hl" data-at="2">86042399980</span></span>
+                      <span class="row">dowód <span class="nt-hl" data-at="2">AAA 000008</span></span>
+                      <span class="row"><span class="nt-hl" data-at="2">ul. Cicha 11 m. 3, Warszawa</span></span>
+                    </div>
+                  </div>
+                  <div class="rightcol">
+                    <div class="nt-paper">
+                      <div class="top"><p class="h">Sprawdzenia w rejestrach</p><span class="nt-btn main" data-tap="3" data-say="0:Sprawdź wszystko|4:Sprawdzam…|7:Sprawdzone">Sprawdzone</span></div>
+                      <ul class="nt-regs">
+                        <li><span class="nt-swap state"><span class="wait" data-in="4" data-out="7"><u></u><u></u><u></u></span><span class="stop slam" data-in="7">Stop</span></span><span><b>PESEL: Joanna Sikora</b><br /><span class="nt-swap"><span class="muted" data-in="0" data-out="7">Czy numer nie jest zastrzeżony</span><span data-in="7">Numer jest zastrzeżony. Klientka musi cofnąć zastrzeżenie przed podpisaniem.</span></span></span></li>
+                        <li><span class="nt-swap state"><span class="wait" data-in="4" data-out="5"><u></u><u></u><u></u></span><span class="ok" data-in="5"><svg class="i" viewBox="0 0 20 20"><path d="M4 10.5 8 14.5 16 5.5"/></svg></span></span><span><b>Księga WA3M/00999505/7</b><br /><span class="nt-swap"><span class="muted" data-in="0" data-out="5">Właściciel, działy III i IV</span><span data-in="5">Właściciel się zgadza. Działy III i IV bez wpisów.</span></span></span></li>
+                        <li><span class="nt-swap state"><span class="wait" data-in="4" data-out="6"><u></u><u></u><u></u></span><span class="ok" data-in="6"><svg class="i" viewBox="0 0 20 20"><path d="M4 10.5 8 14.5 16 5.5"/></svg></span></span><span><b>Ocena ryzyka AML</b><br /><span class="nt-swap"><span class="muted" data-in="0" data-out="6">Uzasadnienie do kontroli</span><span data-in="6">Ryzyko standardowe. Uzasadnienie zapisane.</span></span></span></li>
+                      </ul>
+                    </div>
+                    <div data-in="8"><div class="nt-note stop"><span class="lvl">AI: do poprawy</span><b>Nie podpisuj, dopóki to się nie wyjaśni</b><span class="nt-link">Napisz do klienta</span></div></div>
+                  </div>
+                </div>
+              </div>
+              <figcaption>Dane ze zdjęcia przechodzą przez rejestry. Zastrzeżony PESEL zatrzymuje sprawę, zanim powstanie akt.</figcaption>
+            </figure>
+          </li>
+          <li class="nt-row">
+            <div class="nt-copy">
+              <h3 class="pr-t">Taksa liczy się sama, a klient rozumie akt</h3>
+              <p class="pr-d">Koszty wynikają z treści aktu i stawek obowiązujących od 5 listopada 2026. Wspólniczka z Ukrainy czyta wyjaśnienie umowy spółki po ukraińsku, a nikt nie tłumaczy go ręcznie. Wiąże tylko polski tekst aktu.</p>
+              <ul class="nt-marks">
+                <li><span class="nt-mark">3</span><span>języki wyjaśnienia: polski, angielski i ukraiński</span></li>
+              </ul>
+            </div>
+            <figure class="glass nt-frame" data-scene="fees" data-steps="900 1000 650 650 650 650 1300 950 2600 950 5200">
+              <div class="nt-app" aria-hidden="true">
+                <div class="nt-head"><div><p class="h">Umowa spółki z o.o.</p><span class="muted">Damian Kruk i Olena Kowalenko</span></div><span class="nt-tag extra">Stawki od 5 listopada 2026</span></div>
+                <div class="nt-desk nt-cost">
+                  <div class="nt-paper">
+                    <p class="h">Do zapłaty przy podpisaniu</p>
+                    <div class="field"><span class="muted">Kapitał zakładowy</span><span class="input"><span class="nt-type" data-at="1">10&nbsp;000&nbsp;zł</span></span></div>
+                    <dl>
+                      <div><dt>Taksa notarialna<small>§ 3, od kapitału zakładowego</small></dt><dd data-in="2"><span data-count="2">310,00</span> zł</dd></div>
+                      <div><dt>Wypisy: 2 × 9 stron</dt><dd data-in="3"><span data-count="3">216,00</span> zł</dd></div>
+                      <div><dt>VAT 23%</dt><dd data-in="4"><span data-count="4">120,98</span> zł</dd></div>
+                      <div><dt>Podatek PCC</dt><dd data-in="5"><span data-count="5">45,00</span> zł</dd></div>
+                      <div class="sum"><dt>Razem</dt><dd data-in="6"><span data-count="6">691,98</span> zł</dd></div>
+                    </dl>
+                  </div>
+                  <div class="nt-paper">
+                    <div class="top"><p class="h">Akt prostym językiem</p><span class="nt-seg"><span data-at="0" data-out="8">Polski</span><span data-at="8" data-out="10" data-tap="7">English</span><span class="last" data-at="10" data-tap="9">Українська</span></span></div>
+                    <div class="nt-swap">
+                      <ol data-in="1" data-out="8"><li>Zakładacie spółkę Kawiarnia Pokazowa. Wspólnicy: Damian Kruk i Olena Kowalenko.</li><li>Kapitał to 10&nbsp;000&nbsp;zł. Wspólnicy wpłacają go do spółki i mogą wydać na jej działalność.</li><li data-in="6">Koszt aktu z podatkiem to 692&nbsp;zł.</li></ol>
+                      <ol lang="en" data-in="8" data-out="10"><li>You are setting up a company, Kawiarnia Pokazowa. Partners: Damian Kruk and Olena Kowalenko.</li><li>The share capital is 10,000&nbsp;PLN. The partners pay it into the company, which may spend it on its business.</li><li>The deed with tax costs 692&nbsp;PLN.</li></ol>
+                      <ol lang="uk" data-in="10"><li>Ви створюєте товариство Kawiarnia Pokazowa. Учасники: Damian Kruk, Olena Kowalenko.</li><li>Статутний капітал: 10&nbsp;000&nbsp;zł. Учасники вносять його до товариства, і його можна витрачати на діяльність.</li><li>Вартість акта з податком: 692&nbsp;zł.</li></ol>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <figcaption>Koszty liczą się z treści aktu. Wspólnicy czytają to samo wyjaśnienie po polsku, angielsku i ukraińsku.</figcaption>
+            </figure>
+          </li>
+          <li class="nt-row">
+            <div class="nt-copy">
+              <h3 class="pr-t">Odczytujesz z ekranu, repertorium uzupełnia się samo</h3>
+              <p class="pr-d">Czytasz akapit po akapicie, dużym tekstem. Poprawki nanosisz od razu i na końcu masz gotową listę. Po kliknięciu „Podpisano” akt dostaje numer, a zadania terminy.</p>
+              <ul class="nt-marks">
+                <li><span class="nt-fix"><span class="nt-sr">z </span><s>35 min</s><span class="nt-sr"> na </span><b>18 min</b></span><span>na odczytanie aktu i zebranie poprawek, średnio 4–6 na akt</span></li>
+                <li><span class="nt-fix"><span class="nt-sr">z </span><s>18 min</s><span class="nt-sr"> na </span><b>2 min</b></span><span>na repertorium i zadania po podpisaniu</span></li>
+                <li><span class="nt-mark">0</span><span>numerów repertorium przepisywanych ręcznie</span></li>
+              </ul>
+            </div>
+            <figure class="glass nt-frame" data-scene="reading" data-steps="1500 950 900 1700 950 1400 1800 950 900 900 5200">
+              <div class="nt-app" aria-hidden="true">
+                <div class="nt-head"><div><p class="h">Testament</p><span class="muted">Ryszard Mazurek</span></div><span class="nt-tag" data-say="0:Poprawki: 0|3:Poprawki: 1|5:Poprawki: 4|8:Podpisano">Podpisano</span></div>
+                <div class="nt-read nt-swap">
+                  <div class="nt-pane" data-in="0" data-out="6">
+                    <div class="body big">
+                      <p data-at="0" data-out="2">Dnia 29 grudnia 2026 r. w Kancelarii Notarialnej w Warszawie, przed notariuszem: Helena Zawadzka, staje:</p>
+                      <p data-at="2" data-out="5">Ryszard Mazurek, zamieszkały: <span class="nt-swap nt-v"><span data-in="0" data-out="3">ul. Brzozowa 17</span><span class="new" data-in="3">ul. Brzozowa 71</span></span>, dalej jako Testator.<span class="nt-corr" data-in="3">Adres: <s>ul. Brzozowa 17</s> <span class="nt-hl">ul. Brzozowa 71</span></span></p>
+                      <p data-at="5" data-out="6">Testator do całego spadku powołuje: córkę Katarzynę Mazurek i syna Pawła Mazurka, w udziałach po 1/2.</p>
+                    </div>
+                    <div class="nt-prog"><i class="is-on" data-at="0"></i><i data-at="2"></i><i data-at="5"></i><i data-at="5"></i><i data-at="5"></i><i data-at="5"></i><i data-at="5"></i></div>
+                    <div class="nt-foot"><span class="muted" data-say="0:Akapit 1 z 7|2:Akapit 2 z 7|5:Akapit 7 z 7">Akapit 7 z 7</span><span class="nt-btn">Wstecz</span><span class="nt-swap"><span class="nt-btn main" data-tap="1">Dalej</span><span data-tap="4"></span></span></div>
+                  </div>
+                  <div class="nt-pane" data-in="6">
+                    <div class="body nt-sign">
+                      <div>
+                        <p class="h big">Akt odczytany</p>
+                        <span class="muted">Naniesiono 4 poprawki.</span>
+                        <ul class="nt-list">
+                          <li><b>Testator</b><s>ul. Brzozowa 17</s> <span class="nt-hl">ul. Brzozowa 71</span></li>
+                          <li><b>Spadkobiercy</b><s>1/3</s> <span class="nt-hl">1/2</span> i <s>2/3</s> <span class="nt-hl">1/2</span></li>
+                          <li><b>Zapis</b><span class="nt-hl">zegar po dziadku dla Leszka Mazurka</span></li>
+                        </ul>
+                        <span class="nt-btn main" style="margin-top: 0.8em" data-tap="7">Podpisano</span>
+                      </div>
+                      <div>
+                        <div class="nt-rep slam" data-in="8"><span>Wpis w repertorium</span><strong>Rep. A nr 4358/2026</strong></div>
+                        <ul class="nt-list" data-in="9"><li><b>Wypis dla testatora</b><span class="muted">dzisiaj</span></li><li><b>Wpis do rejestru testamentów NORT</b><span class="muted">w ciągu 7 dni, za zgodą testatora</span></li><li><b>Faktura w KSeF</b><span class="muted">kwoty z karty kosztów</span></li></ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <figcaption>Poprawka przy czytaniu trafia od razu do aktu i na listę. Po podpisaniu są numer w repertorium i zadania.</figcaption>
+            </figure>
+          </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="efekty" class="pr-sec" style="padding-top: 60px">
+        <div class="wrap">
+          <div class="lp-head">
+            <h2 class="disp pr-h2" style="max-width: 16em">Około 46 godzin miesięcznie wraca do kancelarii.</h2>
+            <p class="pr-lead" style="max-width: 44em">
+              Tak wygląda ten sam miesiąc pracy przed wdrożeniem i z aplikacją połączoną ze stroną.
+            </p>
+          </div>
+          <div class="glass lp-table-wrap">
+            <table class="lp-table nt-table">
+              <caption class="nt-sr">Szacunek dla przykładowej kancelarii: praca ręczna i praca z aplikacją</caption>
+              <thead>
+                <tr><th scope="col">Co mierzymy</th><th scope="col">Ręcznie</th><th scope="col">Z aplikacją</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Zapisy i zgłoszenia przez stronę, miesięcznie</th><td>14</td><td><span class="nt-mark">58</span><small>76% z automatycznym wyborem terminu</small></td></tr>
+                <tr><th scope="row">Zgłoszenia z gotowym projektem lub kartą klienta</th><td>0%</td><td><span class="nt-mark">64%</span><small>projekt startuje z szablonu, numeru NIP i kartoteki</small></td></tr>
+                <tr><th scope="row">Przygotowanie projektu aktu</th><td>95 min</td><td><span class="nt-mark">28 min</span></td></tr>
+                <tr><th scope="row">Błędy w danych: PESEL, metraż, hipoteka, AML</th><td>1 na 4 sprawy, późno</td><td><span class="nt-mark">96% przed projektem</span></td></tr>
+                <tr><th scope="row">Weryfikacja dokumentów i rejestrów, na sprawę</th><td>22 min</td><td><span class="nt-mark">4 min</span></td></tr>
+                <tr><th scope="row">Dopytywanie klienta o braki, na sprawę</th><td>3,4 rundy</td><td><span class="nt-mark">1,1 rundy</span></td></tr>
+                <tr><th scope="row">Odczytanie aktu i zebranie poprawek</th><td>35 min</td><td><span class="nt-mark">18 min</span></td></tr>
+                <tr><th scope="row">Repertorium i zadania po podpisaniu, na akt</th><td>18 min</td><td><span class="nt-mark">2 min</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <dl class="glass nt-sum">
+            <div><dt>mniej pracy w miesiącu, w tym 11 godzin na obsłudze zgłoszeń</dt><dd>46 h</dd></div>
+            <div><dt>wartość tego czasu w miesiącu, przy 200 zł za godzinę pracy zespołu</dt><dd>9&nbsp;200 zł</dd></div>
+          </dl>
+          <p class="nt-source">
+            To szacunek dla przykładowej kancelarii, a nie wyniki konkretnego klienta. Na pokazie wstawimy Twoje liczby:
+            ile aktów, ile minut i jaka stawka.
+          </p>
+        </div>
+      </section>
+
+      <section id="tajemnica" class="pr-sec" style="padding-top: 60px">
+        <span class="pr-pool" aria-hidden="true" style="right: 2%; top: 20%; width: 620px; height: 420px"></span>
+        <div class="wrap">
+          <div class="nt-row">
+            <div class="nt-copy">
+              <h2 class="disp pr-h2" style="font-size: clamp(28px, 3vw, 44px)">AI dostaje znaczniki, nie nazwiska.</h2>
+              <p class="pr-d">
+                Nazwiska, numery PESEL, dowody, adresy i księgi wieczyste aplikacja zamienia na znaczniki, zanim tekst trafi
+                do modelu AI. Kwoty, metraże i terminy zostają, bo bez nich AI nie zauważy, że coś się nie zgadza.
+              </p>
+              <p class="pr-d">
+                Lista, który znacznik oznacza którą osobę, nie wychodzi z kancelarii. Zakres zamiany i zapisy o tajemnicy
+                notarialnej ustalamy przed wdrożeniem.
+              </p>
+            </div>
+            <figure class="glass nt-frame" data-scene="mask" data-steps="1200 620 620 620 620 1300 5200">
+              <div class="nt-app" aria-hidden="true">
+                <div class="nt-desk nt-mask">
+                  <div><p class="h">Widzi kancelaria</p><span class="muted">Pełny tekst z danymi klienta</span><div class="lines"><span class="row"><span class="nt-hl" data-fly="1" data-to="#nt-t1" data-fly-as="[OSOBA_1]">Marcin Zalewski</span>,</span><span class="row">rodzice: <span class="nt-hl" data-fly="2" data-to="#nt-t2" data-fly-as="[RODZICE_1]">Piotr i Ewa</span>,</span><span class="row">PESEL: <span class="nt-hl" data-fly="3" data-to="#nt-t3" data-fly-as="[PESEL_1]">88110299972</span>,</span><span class="row">dowód: <span class="nt-hl" data-fly="4" data-to="#nt-t4" data-fly-as="[DOWÓD_1]">AAA 000002</span>,</span><span class="row">adres: <span class="nt-hl" data-fly="5" data-to="#nt-t5" data-fly-as="[ADRES_1]">ul. Wiśniowa 8, Piaseczno</span>.</span><span class="row">Zapłacę do 25 stycznia 2027.</span></div></div>
+                  <div><p class="h">Widzi AI</p><span class="muted" data-say="0:Zamienione: 0 danych|1:Zamienione: 1 dana|2:Zamienione: 2 dane|3:Zamienione: 3 dane|4:Zamienione: 4 dane|5:Zamienione: 5 danych">Zamienione: 5 danych</span><div class="lines"><span class="row"><span class="nt-token" id="nt-t1" data-at="1">[OSOBA_1]</span>,</span><span class="row">rodzice: <span class="nt-token" id="nt-t2" data-at="2">[RODZICE_1]</span>,</span><span class="row">PESEL: <span class="nt-token" id="nt-t3" data-at="3">[PESEL_1]</span>,</span><span class="row">dowód: <span class="nt-token" id="nt-t4" data-at="4">[DOWÓD_1]</span>,</span><span class="row">adres: <span class="nt-token" id="nt-t5" data-at="5">[ADRES_1]</span>.</span><span class="row">Zapłacę do 25 stycznia 2027.</span></div></div>
+                </div>
+              </div>
+              <figcaption>Dane osobowe zamieniają się na znaczniki. Kwoty i terminy zostają.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="oferta" class="pr-sec" style="padding-top: 60px">
+        <div class="wrap">
+          <h2 class="disp pr-h2" style="max-width: 15em; margin-bottom: 40px">Aplikacja i strona, które znają te same sprawy.</h2>
+          <div class="nt-offer">
+            <div class="glass">
+              <h3 class="pr-t">Aplikacja dla kancelarii</h3>
+              <ul class="lp-list two">
+                <li><span class="pr-dot"></span><span><b>Projekty aktów</b> z 7 szablonów, od sprzedaży mieszkania po poświadczenie dziedziczenia.</span></li>
+                <li><span class="pr-dot"></span><span><b>Dane z maila i zdjęcia</b> z zaznaczeniem, skąd pochodzi każda z nich.</span></li>
+                <li><span class="pr-dot"></span><span><b>Dokumenty i braki</b> ze wszystkich spraw na jednej liście.</span></li>
+                <li><span class="pr-dot"></span><span><b>Rejestry i AML</b> sprawdzane razem, z zapisanym wynikiem.</span></li>
+                <li><span class="pr-dot"></span><span><b>Koszty</b> z taksą, VAT, podatkami i wypisami.</span></li>
+                <li><span class="pr-dot"></span><span><b>Tryb prezentacji</b> do odczytania aktu i zebrania poprawek.</span></li>
+                <li><span class="pr-dot"></span><span><b>Repertorium</b> z numerem nadanym przy podpisaniu.</span></li>
+                <li><span class="pr-dot"></span><span><b>Pliki Word</b> z gotowym projektem do dalszej pracy.</span></li>
+              </ul>
+            </div>
+            <div class="glass">
+              <h3 class="pr-t">Strona z zapisami</h3>
+              <ul class="lp-list">
+                <li><span class="pr-dot"></span><span><b>Zapisy przez całą dobę</b> z wyborem sprawy, dnia i godziny.</span></li>
+                <li><span class="pr-dot"></span><span><b>Lista dokumentów,</b> którą klient dostaje zaraz po zapisie.</span></li>
+                <li><span class="pr-dot"></span><span><b>Strona sprawy,</b> na której klient sam uzupełnia braki, bez zakładania konta.</span></li>
+                <li><span class="pr-dot"></span><span><b>Wygoda na telefonie,</b> bo tam klienci szukają notariusza wieczorem.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="proces" class="pr-sec" style="padding-top: 60px">
+        <div class="wrap">
+          <h2 class="disp pr-h2" style="max-width: 14em">Od pokazu do pierwszego aktu w trzech krokach.</h2>
+          <ol class="pr-steps lp-steps">
+            <li>
+              <span class="pr-n" aria-hidden="true">1</span>
+              <h3 class="pr-t" style="font-size: 22px">Pokaz i Twoje liczby</h3>
+              <p class="pr-d" style="font-size: 16px">W 20 minut przechodzimy przez jedną sprawę w aplikacji i liczymy, ile czasu odzyska Twoja kancelaria.</p>
+            </li>
+            <li>
+              <span class="pr-n" aria-hidden="true">2</span>
+              <h3 class="pr-t" style="font-size: 22px">Twoje wzory i zasady</h3>
+              <p class="pr-d" style="font-size: 16px">Dopasowuję szablony aktów, stawki i stronę kancelarii. Treść szablonów i uwag zatwierdzasz Ty.</p>
+            </li>
+            <li>
+              <span class="pr-n" aria-hidden="true">3</span>
+              <h3 class="pr-t" style="font-size: 22px">Podłączenie i start</h3>
+              <p class="pr-d" style="font-size: 16px">Łączę aplikację z pocztą, kalendarzem i rejestrami. Zaczynamy od kilku spraw próbnych, a potem od prawdziwych.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="about" class="pr-sec" style="padding-top: 60px">
+        <div class="wrap pr-about">
+          <div class="pr-portrait pr-ring">
+            <img src="/krzysztof-dabrowski.webp" width="660" height="878" loading="lazy" decoding="async" alt="Krzysztof Dąbrowski, w białej koszuli, na zewnątrz." />
+            <span class="glass pr-plabel">Krzysztof Dąbrowski · Założyciel</span>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 22px">
+            <h2 class="disp pr-h2" style="font-size: clamp(38px, 4.8vw, 68px)">Cześć, jestem Krzysztof.</h2>
+            <p class="pr-lead pr-lead-hi">
+              Jestem projektantem i programistą. Od 2019 roku projektuję i programuję dla firm usługowych.
+              Współpracowałem z ponad 30 firmami.
+            </p>
+            <p class="pr-lead">Pracujesz bezpośrednio ze mną, od pierwszej rozmowy po każdą aktualizację.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="pr-sec" style="padding-top: 40px">
+        <div class="wrap pr-qa">
+          <aside id="review" class="glass pr-review">
+            <div style="display: flex; align-items: center; gap: 14px">
+              <span class="pr-play pr-ring" aria-hidden="true"><svg class="ic fill" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"></path></svg></span>
+              <span class="pr-vtime">Krótkie nagranie, około 5 minut</span>
+            </div>
+            <h2 class="disp" style="margin: 0; font-size: clamp(22px, 2vw, 28px); line-height: 1.12">Bezpłatna analiza wideo strony Twojej kancelarii.</h2>
+            <p class="pr-d" style="font-size: 16px">
+              Wyślij adres strony. W ciągu 3 dni roboczych dostaniesz krótkie nagranie z 3 najważniejszymi poprawkami, dzięki
+              którym klientom łatwiej będzie umówić wizytę. Bez rozmowy i bez presji zakupu.
+            </p>
+            <form class="pr-form" action="https://submit-form.com/nF9PeLkU9" method="POST" data-review-form="notary-pl">
+              <input type="hidden" name="form" value="video_review" />
+              <div class="pr-field">
+                <label for="pr-site">Adres strony kancelarii</label>
+                <input
+                  id="pr-site"
+                  class="pr-input"
+                  type="text"
+                  name="site_url"
+                  inputmode="url"
+                  autocomplete="url"
+                  autocapitalize="off"
+                  spellcheck="false"
+                  placeholder="twojakancelaria.pl"
+                  required
+                />
+              </div>
+              <div class="pr-field">
+                <label for="pr-email">Twój adres e-mail</label>
+                <input id="pr-email" class="pr-input" type="email" name="email" autocomplete="email" placeholder="ty@twojakancelaria.pl" required />
+              </div>
+              <button type="submit" class="btn btn-ink" style="width: 100%">Wyślij mi bezpłatną analizę</button>
+              <p class="pr-status" role="status" aria-live="polite" data-form-status></p>
+            </form>
+          </aside>
+          <div class="pr-faq">
+            <h2 class="disp pr-h2" style="font-size: clamp(30px, 3.3vw, 48px); margin-bottom: 16px">Najczęstsze pytania</h2>
+            <details open>
+              <summary>Czy AI pisze akt za mnie?<span class="pr-pm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span></summary>
+              <p>Nie. Projekt powstaje z Twojego szablonu i danych klienta, a każda uwaga AI czeka na Twoją decyzję. Na projekcie jest dopisek, że wymaga sprawdzenia przez notariusza.</p>
+            </details>
+            <details>
+              <summary>Co z tajemnicą notarialną?<span class="pr-pm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span></summary>
+              <p>Aplikacja jest zaprojektowana tak, żeby model AI dostawał znaczniki zamiast nazwisk, numerów PESEL i adresów. Zakres zamiany, miejsce przechowywania danych i zapisy w umowie ustalamy przed wdrożeniem.</p>
+            </details>
+            <details>
+              <summary>Czy aplikacja jest już podłączona do rejestrów?<span class="pr-pm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span></summary>
+              <p>Wersja pokazowa działa na zmyślonych danych: rejestry, poczta i AI są w niej symulowane. Połączenie z prawdziwymi systemami robimy przy wdrożeniu, w ramach uprawnień Twojej kancelarii.</p>
+            </details>
+            <details>
+              <summary>Skąd są liczby na tej stronie?<span class="pr-pm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span></summary>
+              <p>To szacunek dla przykładowej kancelarii: 58 zgłoszeń miesięcznie i 200 zł za godzinę pracy zespołu. To nie są wyniki konkretnego klienta. Na pokazie wstawimy Twoje liczby i zobaczysz swój wynik.</p>
+            </details>
+            <details>
+              <summary>Czy mogę używać własnych wzorów aktów?<span class="pr-pm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span></summary>
+              <p>Tak. Szablony dopasowuję do Twoich wzorów, a ich treść zatwierdzasz Ty. W gotowym projekcie zmienisz każde zdanie.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="book" class="pr-final">
+        <span class="pr-orb pr-ring" aria-hidden="true"></span>
+        <span class="pr-orbc" aria-hidden="true"></span>
+        <div class="wrap" style="position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 26px">
+          <h2 class="disp pr-h2" style="max-width: 13em">Przejdźmy razem przez jeden akt.</h2>
+          <p class="pr-lead" style="text-align: center; color: #c3c9d6; max-width: 32em">
+            20 minut online. Pokażę aplikację na przykładowej sprawie i policzymy, ile czasu odzyska Twoja kancelaria.
+          </p>
+          <a href="#book" class="btn btn-pearl" style="min-height: 58px; padding: 0 34px; font-size: 16px" data-booking-cta="final">Umów pokaz</a>
+          <a href="#review" class="pr-link" style="color: #f7f8fa; text-decoration-color: rgba(247, 248, 250, 0.4)" data-review-cta="final"
+            >Wolisz nie rozmawiać? Odbierz bezpłatną analizę wideo strony.</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="pr-footer">
+      <div class="wrap pr-ftop">
+        <a href="/pl/" class="pr-logo" style="font-size: 15px">subsecond</a>
+        <nav aria-label="Stopka">
+          <a href="/pl/">Strona główna</a>
+          <a href="/pl/social-media/">Social media</a>
+          <a href="/pl/strony-dla-klinik/">Strony dla klinik</a>
+          <a href="/pl/dla-notariuszy/">Dla notariuszy</a>
+          <a href="/" hreflang="en" lang="en">English</a>
+          <a href="mailto:hello@subsecond.app">hello@subsecond.app</a>
+        </nav>
+        <span>© <span id="footer-year">2026</span> Subsecond</span>
+      </div>
+      <span class="pr-giant" aria-hidden="true">subsecond</span>
+    </footer>
+
+    <div class="calendly-modal-overlay" id="calendlyModal" role="dialog" aria-modal="true" aria-label="Umów pokaz aplikacji">
+      <button type="button" class="calendly-modal-close" id="calendly-modal-close" aria-label="Zamknij kalendarz">&times;</button>
+      <div class="calendly-modal">
+        <div class="calendly-inline-widget" id="calendly-inline-widget" data-calendly-embed="modal" data-calendly-lazy="manual" data-auto-load="false"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/notary.ts"></script>
+  </body>
+</html>

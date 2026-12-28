@@ -106,6 +106,7 @@ export default defineConfig({
         homePl: 'pl/index.html',
         socialMediaPl: 'pl/social-media/index.html',
         clinicWebsitesPl: 'pl/strony-dla-klinik/index.html',
+        notaryPl: 'pl/dla-notariuszy/index.html',
       },
     },
   },

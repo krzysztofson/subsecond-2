@@ -24,13 +24,15 @@ export function normalizeSiteUrl(raw: string): string | null {
 
 const MESSAGES_BY_LANG = {
   en: {
-    badUrl: 'Enter your website address, e.g. yourclinic.com',
+    badUrl: 'Enter your website address, e.g. ',
+    exampleUrl: 'yourclinic.com',
     sending: 'Sending…',
     sent: 'Thanks! Your video review is on its way. Expect it in your inbox within 3 business days.',
     error: 'That didn’t go through. Try again, or email hello@subsecond.app.',
   },
   pl: {
-    badUrl: 'Wpisz adres swojej strony, np. twojaklinika.pl',
+    badUrl: 'Wpisz adres swojej strony, np. ',
+    exampleUrl: 'twojaklinika.pl',
     sending: 'Wysyłam…',
     sent: 'Dziękuję! Nagranie z analizą jest w drodze. Trafi na Twoją skrzynkę w ciągu 3 dni roboczych.',
     error: 'Nie udało się wysłać. Spróbuj ponownie albo napisz na hello@subsecond.app.',
@@ -68,7 +70,9 @@ export function initReviewForms(root: ParentNode = document): void {
 
       const siteUrl = site ? normalizeSiteUrl(site.value) : null;
       if (site && !siteUrl) {
-        site.setCustomValidity(messages().badUrl);
+        // The placeholder already shows an address that fits the page's audience.
+        const example = site.placeholder.includes('.') ? site.placeholder : messages().exampleUrl;
+        site.setCustomValidity(messages().badUrl + example);
         site.reportValidity();
         return;
       }
